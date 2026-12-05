@@ -1,0 +1,118 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,54,&H00F8FAFF,&H000000FF,&H00101018,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,40,40,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.18,Default,,0,0,0,,Thế giới này {\c&H006868FF&}chỉ còn đúng{\r}
+Dialogue: 0,0:00:01.20,0:00:02.48,Default,,0,0,0,,{\c&H006868FF&}năm phút{\r} nữa là biến mất.
+Dialogue: 0,0:00:02.50,0:00:03.68,Default,,0,0,0,,Vậy mà khi bước vào ngôi
+Dialogue: 0,0:00:03.70,0:00:04.70,Default,,0,0,0,,làng phủ sương này
+Dialogue: 0,0:00:04.80,0:00:06.08,Default,,0,0,0,,tôi chẳng thấy {\c&H006868FF&}ai khóc{\r}.
+Dialogue: 0,0:00:06.10,0:00:06.98,Default,,0,0,0,,Cả con phố vẫn rực
+Dialogue: 0,0:00:07.00,0:00:07.80,Default,,0,0,0,,sáng {\c&H004CD0FF&}đèn lồng{\r}
+Dialogue: 0,0:00:07.90,0:00:09.48,Default,,0,0,0,,người ta {\c&H004CD0FF&}nâng chén{\r} trò chuyện
+Dialogue: 0,0:00:09.50,0:00:11.18,Default,,0,0,0,,cười nói điềm nhiên ngay
+Dialogue: 0,0:00:11.20,0:00:12.08,Default,,0,0,0,,dưới {\c&H00FFE259&}vầng trăng{\r} đã nứt
+Dialogue: 0,0:00:12.10,0:00:12.40,Default,,0,0,0,,làm đôi.
+Dialogue: 0,0:00:13.00,0:00:13.80,Default,,0,0,0,,Tôi là {\c&H004CD0FF&}Ren{\r}
+Dialogue: 0,0:00:13.90,0:00:14.88,Default,,0,0,0,,một {\c&H004CD0FF&}nhà lữ hành{\r} đi qua
+Dialogue: 0,0:00:14.90,0:00:15.98,Default,,0,0,0,,những {\c&H00FFE259&}thế giới{\r} chỉ còn vài
+Dialogue: 0,0:00:16.00,0:00:16.50,Default,,0,0,0,,phút cuối đời.
+Dialogue: 0,0:00:17.10,0:00:18.18,Default,,0,0,0,,Tôi dừng chân trước hiên một
+Dialogue: 0,0:00:18.20,0:00:18.80,Default,,0,0,0,,căn nhà nhỏ.
+Dialogue: 0,0:00:19.30,0:00:20.28,Default,,0,0,0,,Có một {\c&H004CD0FF&}cô bé{\r} ngồi lặng
+Dialogue: 0,0:00:20.30,0:00:21.10,Default,,0,0,0,,lẽ ở đó
+Dialogue: 0,0:00:21.20,0:00:22.28,Default,,0,0,0,,tay cầm mẩu {\c&H004CD0FF&}than củi{\r}
+Dialogue: 0,0:00:22.30,0:00:22.90,Default,,0,0,0,,vẽ lên giấy.
+Dialogue: 0,0:00:23.50,0:00:24.78,Default,,0,0,0,,Tôi bước tới hỏi vì sao
+Dialogue: 0,0:00:24.80,0:00:25.78,Default,,0,0,0,,{\c&H00FFE259&}bầu trời{\r} sắp sập mà chẳng
+Dialogue: 0,0:00:25.80,0:00:26.40,Default,,0,0,0,,ai hoảng loạn.
+Dialogue: 0,0:00:26.90,0:00:27.68,Default,,0,0,0,,Em không đáp
+Dialogue: 0,0:00:27.70,0:00:28.80,Default,,0,0,0,,chỉ khẽ {\c&H004CD0FF&}mỉm cười{\r}
+Dialogue: 0,0:00:28.90,0:00:30.18,Default,,0,0,0,,rồi đưa tay chỉ lên vầng
+Dialogue: 0,0:00:30.20,0:00:30.80,Default,,0,0,0,,trăng {\c&H006868FF&}đang vỡ{\r}.
+Dialogue: 0,0:00:31.90,0:00:32.68,Default,,0,0,0,,Nhìn xuống tờ tranh trên
+Dialogue: 0,0:00:32.70,0:00:33.28,Default,,0,0,0,,đùi em
+Dialogue: 0,0:00:33.30,0:00:33.80,Default,,0,0,0,,tôi khựng lại.
+Dialogue: 0,0:00:34.40,0:00:35.78,Default,,0,0,0,,Góc giấy chi chít hàng ngàn
+Dialogue: 0,0:00:35.80,0:00:37.08,Default,,0,0,0,,vạch gạch đếm ngày
+Dialogue: 0,0:00:37.10,0:00:38.20,Default,,0,0,0,,kéo dài hơn một trăm năm.
+Dialogue: 0,0:00:38.90,0:00:39.60,Default,,0,0,0,,Đúng lúc ấy
+Dialogue: 0,0:00:39.70,0:00:40.68,Default,,0,0,0,,không gian quanh tôi chợt
+Dialogue: 0,0:00:40.70,0:00:41.60,Default,,0,0,0,,nhòe đi một nhịp
+Dialogue: 0,0:00:41.70,0:00:42.38,Default,,0,0,0,,hệt như một {\c&H004CD0FF&}cuộn phim{\r}
+Dialogue: 0,0:00:42.40,0:00:43.00,Default,,0,0,0,,cũ bị xước.
+Dialogue: 0,0:00:43.50,0:00:44.18,Default,,0,0,0,,Dáng người ngoài quảng
+Dialogue: 0,0:00:44.20,0:00:45.70,Default,,0,0,0,,trường thoáng mờ đi thành sương
+Dialogue: 0,0:00:45.80,0:00:47.08,Default,,0,0,0,,rồi lại hiện rõ như chưa
+Dialogue: 0,0:00:47.10,0:00:47.80,Default,,0,0,0,,từng có gì xảy ra.
+Dialogue: 0,0:00:48.50,0:00:49.58,Default,,0,0,0,,Chiếc đồng hồ đá giữa làng
+Dialogue: 0,0:00:49.60,0:00:50.58,Default,,0,0,0,,rung lên từng hồi
+Dialogue: 0,0:00:50.60,0:00:51.78,Default,,0,0,0,,nhưng kim vẫn kẹt cứng ở
+Dialogue: 0,0:00:51.80,0:00:52.58,Default,,0,0,0,,mốc mười một giờ năm
+Dialogue: 0,0:00:52.60,0:00:52.90,Default,,0,0,0,,mươi lăm.
+Dialogue: 0,0:00:53.70,0:00:55.20,Default,,0,0,0,,Đến lúc này tôi mới hiểu.
+Dialogue: 0,0:00:55.30,0:00:56.58,Default,,0,0,0,,{\c&H00FFE259&}Ngôi làng{\r} này đã tắt từ
+Dialogue: 0,0:00:56.60,0:00:57.20,Default,,0,0,0,,một trăm năm trước.
+Dialogue: 0,0:00:57.80,0:00:59.00,Default,,0,0,0,,Thứ còn lại trước mắt tôi
+Dialogue: 0,0:00:59.10,0:01:00.08,Default,,0,0,0,,chỉ là năm phút {\c&H006868FF&}cuối cùng{\r}
+Dialogue: 0,0:01:00.10,0:01:00.78,Default,,0,0,0,,bị giữ mãi trong một
+Dialogue: 0,0:01:00.80,0:01:01.10,Default,,0,0,0,,vòng lặp.
+Dialogue: 0,0:01:01.90,0:01:02.98,Default,,0,0,0,,Đêm trăng vỡ năm đó
+Dialogue: 0,0:01:03.00,0:01:04.00,Default,,0,0,0,,không một ai kịp rời đi.
+Dialogue: 0,0:01:04.60,0:01:05.38,Default,,0,0,0,,Đêm đầu tiên vòng lặp
+Dialogue: 0,0:01:05.40,0:01:05.98,Default,,0,0,0,,bắt đầu
+Dialogue: 0,0:01:06.00,0:01:06.98,Default,,0,0,0,,cả làng chìm trong tiếng
+Dialogue: 0,0:01:07.00,0:01:07.90,Default,,0,0,0,,khóc và sự hoảng loạn.
+Dialogue: 0,0:01:08.50,0:01:09.50,Default,,0,0,0,,Rồi đêm thứ mười
+Dialogue: 0,0:01:09.80,0:01:10.70,Default,,0,0,0,,đêm thứ một trăm
+Dialogue: 0,0:01:10.80,0:01:12.08,Default,,0,0,0,,họ dần nhận ra mình chẳng
+Dialogue: 0,0:01:12.10,0:01:13.00,Default,,0,0,0,,thể xoay chuyển được kết cục.
+Dialogue: 0,0:01:13.60,0:01:14.58,Default,,0,0,0,,Vậy là họ chọn một
+Dialogue: 0,0:01:14.60,0:01:14.90,Default,,0,0,0,,cách khác.
+Dialogue: 0,0:01:15.50,0:01:16.28,Default,,0,0,0,,Nếu mãi mãi {\c&H006868FF&}chỉ còn{\r}
+Dialogue: 0,0:01:16.30,0:01:17.08,Default,,0,0,0,,lại {\c&H006868FF&}năm phút{\r}
+Dialogue: 0,0:01:17.10,0:01:17.78,Default,,0,0,0,,họ sẽ dùng nó để
+Dialogue: 0,0:01:17.80,0:01:18.40,Default,,0,0,0,,thắp đèn
+Dialogue: 0,0:01:18.50,0:01:19.80,Default,,0,0,0,,ăn một bữa {\c&H00A8FF6E&}trọn vẹn{\r} và
+Dialogue: 0,0:01:19.90,0:01:20.60,Default,,0,0,0,,{\c&H004CD0FF&}mỉm cười{\r} bên nhau.
+Dialogue: 0,0:01:21.20,0:01:22.40,Default,,0,0,0,,Đồng hồ điểm phút cuối.
+Dialogue: 0,0:01:22.80,0:01:24.00,Default,,0,0,0,,{\c&H00FFE259&}Bầu trời{\r} vỡ tan
+Dialogue: 0,0:01:24.20,0:01:25.58,Default,,0,0,0,,{\c&H004CD0FF&}ánh sáng{\r} đổ xuống mái ngói
+Dialogue: 0,0:01:25.60,0:01:26.20,Default,,0,0,0,,như một cơn mưa.
+Dialogue: 0,0:01:26.80,0:01:28.08,Default,,0,0,0,,Cả {\c&H00FFE259&}ngôi làng{\r} dần tan
+Dialogue: 0,0:01:28.10,0:01:28.70,Default,,0,0,0,,vào không trung
+Dialogue: 0,0:01:29.50,0:01:31.00,Default,,0,0,0,,còn {\c&H004CD0FF&}cô bé{\r} chỉ đứng dậy
+Dialogue: 0,0:01:31.10,0:01:31.80,Default,,0,0,0,,ôm lấy tờ tranh
+Dialogue: 0,0:01:32.20,0:01:33.48,Default,,0,0,0,,vẫy tay chào tôi mà không
+Dialogue: 0,0:01:33.50,0:01:34.30,Default,,0,0,0,,rơi một giọt {\c&H006868FF&}nước mắt{\r}.
+Dialogue: 0,0:01:35.40,0:01:36.30,Default,,0,0,0,,Tôi không thể cứu họ.
+Dialogue: 0,0:01:37.00,0:01:38.48,Default,,0,0,0,,Thậm chí tôi đã đến muộn
+Dialogue: 0,0:01:38.50,0:01:39.20,Default,,0,0,0,,cả một trăm năm.
+Dialogue: 0,0:01:40.20,0:01:40.88,Default,,0,0,0,,Tôi chỉ kịp giơ máy
+Dialogue: 0,0:01:40.90,0:01:41.50,Default,,0,0,0,,ảnh lên
+Dialogue: 0,0:01:41.60,0:01:43.30,Default,,0,0,0,,giữ lại đúng một tấm phim
+Dialogue: 0,0:01:43.40,0:01:45.00,Default,,0,0,0,,trước khi ánh đèn {\c&H006868FF&}tắt hẳn{\r}
+Dialogue: 0,0:01:45.20,0:01:46.78,Default,,0,0,0,,và cả con phố {\c&H006868FF&}biến mất{\r}
+Dialogue: 0,0:01:46.80,0:01:47.30,Default,,0,0,0,,không dấu vết.
+Dialogue: 0,0:01:48.60,0:01:49.38,Default,,0,0,0,,Tôi kẹp {\c&H004CD0FF&}tấm ảnh{\r} vào
+Dialogue: 0,0:01:49.40,0:01:50.10,Default,,0,0,0,,{\c&H004CD0FF&}cuốn sổ{\r} cũ.
+Dialogue: 0,0:01:50.90,0:01:52.10,Default,,0,0,0,,Đi qua nhiều {\c&H00FFE259&}thế giới{\r}
+Dialogue: 0,0:01:52.20,0:01:53.28,Default,,0,0,0,,tôi thấy có những kết cục
+Dialogue: 0,0:01:53.30,0:01:54.30,Default,,0,0,0,,vốn chẳng thể đổi thay
+Dialogue: 0,0:01:55.00,0:01:56.18,Default,,0,0,0,,nhưng cách đi qua những phút
+Dialogue: 0,0:01:56.20,0:01:57.48,Default,,0,0,0,,{\c&H006868FF&}cuối cùng{\r} luôn nằm trong
+Dialogue: 0,0:01:57.50,0:01:58.00,Default,,0,0,0,,tay mỗi người.
+Dialogue: 0,0:01:59.00,0:01:59.60,Default,,0,0,0,,Đêm mai
+Dialogue: 0,0:01:59.80,0:02:00.98,Default,,0,0,0,,ánh đèn ở {\c&H00FFE259&}ngôi làng{\r} ấy
+Dialogue: 0,0:02:01.00,0:02:01.70,Default,,0,0,0,,sẽ lại sáng lên.
+Dialogue: 0,0:02:02.50,0:02:04.28,Default,,0,0,0,,Còn tôi tiếp tục bước sang
+Dialogue: 0,0:02:04.30,0:02:05.50,Default,,0,0,0,,{\c&H00FFE259&}thế giới{\r} sắp tắt tiếp theo.

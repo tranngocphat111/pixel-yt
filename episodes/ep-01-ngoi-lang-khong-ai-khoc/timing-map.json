@@ -1,0 +1,338 @@
+{
+  "episode": "ep-01-ngoi-lang-khong-ai-khoc",
+  "audio_file": "audio/voice.wav",
+  "audio_duration": 125.83,
+  "total_shots": 33,
+  "shots": [
+    {
+      "id": "01",
+      "start": 0.0,
+      "end": 2.5,
+      "actual_dur": 2.5,
+      "vids_dur": 3,
+      "vo": "Thế giới này chỉ còn đúng năm phút nữa là biến mất.",
+      "shot_type": "Wide Low-Angle Establishing",
+      "has_ren": false
+    },
+    {
+      "id": "02",
+      "start": 2.5,
+      "end": 6.1,
+      "actual_dur": 3.6,
+      "vids_dur": 4,
+      "vo": "Vậy mà khi bước vào ngôi làng phủ sương này, tôi chẳng thấy ai khóc.",
+      "shot_type": "Rear Tracking Shot",
+      "has_ren": true
+    },
+    {
+      "id": "03",
+      "start": 6.1,
+      "end": 9.5,
+      "actual_dur": 3.4,
+      "vids_dur": 4,
+      "vo": "Cả con phố vẫn rực sáng đèn lồng, người ta nâng chén trò chuyện,",
+      "shot_type": "Slow Horizontal Pan",
+      "has_ren": false
+    },
+    {
+      "id": "04",
+      "start": 9.5,
+      "end": 12.7,
+      "actual_dur": 3.2,
+      "vids_dur": 4,
+      "vo": "cười nói điềm nhiên ngay dưới vầng trăng đã nứt làm đôi.",
+      "shot_type": "Extreme Close-Up (Ren looking up)",
+      "has_ren": true
+    },
+    {
+      "id": "05",
+      "start": 12.7,
+      "end": 23.2,
+      "actual_dur": 10.5,
+      "vids_dur": 5,
+      "vo": "Tôi là Ren, một nhà lữ hành đi qua những thế giới chỉ còn vài phút cuối đời. Tôi dừng chân trước hiên một căn nhà nhỏ. Có một cô bé ngồi lặng lẽ ở đó, tay cầm mẩu than củi vẽ lên giấy.",
+      "shot_type": "Over-the-Shoulder",
+      "has_ren": true
+    },
+    {
+      "id": "06",
+      "start": 23.2,
+      "end": 26.65,
+      "actual_dur": 3.45,
+      "vids_dur": 4,
+      "vo": "Tôi bước tới hỏi vì sao bầu trời sắp sập mà chẳng ai hoảng loạn.",
+      "shot_type": "Low-Angle Medium Two-Shot",
+      "has_ren": true
+    },
+    {
+      "id": "07",
+      "start": 26.65,
+      "end": 28.85,
+      "actual_dur": 2.2,
+      "vids_dur": 3,
+      "vo": "Em không đáp, chỉ khẽ mỉm cười",
+      "shot_type": "Close-Up (Little girl smiling)",
+      "has_ren": false
+    },
+    {
+      "id": "08",
+      "start": 28.85,
+      "end": 31.35,
+      "actual_dur": 2.5,
+      "vids_dur": 3,
+      "vo": "rồi đưa tay chỉ lên vầng trăng đang vỡ.",
+      "shot_type": "Low-Angle Upward Tilt (Hand pointing to moon)",
+      "has_ren": false
+    },
+    {
+      "id": "09",
+      "start": 31.35,
+      "end": 34.1,
+      "actual_dur": 2.75,
+      "vids_dur": 5,
+      "vo": "Nhìn xuống tờ tranh trên đùi em, tôi khựng lại.",
+      "shot_type": "Top-Down Close-Up (Sketchbook)",
+      "has_ren": false
+    },
+    {
+      "id": "10",
+      "start": 34.1,
+      "end": 38.55,
+      "actual_dur": 4.45,
+      "vids_dur": 5,
+      "vo": "Góc giấy chi chít hàng ngàn vạch gạch đếm ngày, kéo dài hơn một trăm năm.",
+      "shot_type": "Macro Push-In (Tally marks)",
+      "has_ren": false
+    },
+    {
+      "id": "11",
+      "start": 38.55,
+      "end": 43.25,
+      "actual_dur": 4.7,
+      "vids_dur": 5,
+      "vo": "Đúng lúc ấy, không gian quanh tôi chợt nhòe đi một nhịp, hệt như một cuộn phim cũ bị xước.",
+      "shot_type": "Dutch Angle Close-Up (Ren startled)",
+      "has_ren": true
+    },
+    {
+      "id": "12",
+      "start": 43.25,
+      "end": 48.15,
+      "actual_dur": 4.9,
+      "vids_dur": 5,
+      "vo": "Dáng người ngoài quảng trường thoáng mờ đi thành sương, rồi lại hiện rõ như chưa từng có gì xảy ra.",
+      "shot_type": "Medium Wide (Flickering translucent villagers)",
+      "has_ren": false
+    },
+    {
+      "id": "13",
+      "start": 48.15,
+      "end": 53.3,
+      "actual_dur": 5.15,
+      "vids_dur": 5,
+      "vo": "Chiếc đồng hồ đá giữa làng rung lên từng hồi, nhưng kim vẫn kẹt cứng ở mốc mười một giờ năm mươi lăm.",
+      "shot_type": "Close-Up (Frozen stone clocktower 11:55)",
+      "has_ren": false
+    },
+    {
+      "id": "14",
+      "start": 53.3,
+      "end": 57.5,
+      "actual_dur": 4.2,
+      "vids_dur": 5,
+      "vo": "Đến lúc này tôi mới hiểu. Ngôi làng này đã tắt từ một trăm năm trước.",
+      "shot_type": "Medium Front Shot (Ren realizing in lantern lane)",
+      "has_ren": true
+    },
+    {
+      "id": "15",
+      "start": 57.5,
+      "end": 60.1,
+      "actual_dur": 2.6,
+      "vids_dur": 3,
+      "vo": "Thứ còn lại trước mắt tôi chỉ là năm phút cuối cùng",
+      "shot_type": "High-Angle Wide (Spectral glowing village)",
+      "has_ren": false
+    },
+    {
+      "id": "16",
+      "start": 60.1,
+      "end": 61.5,
+      "actual_dur": 1.4,
+      "vids_dur": 4,
+      "vo": "bị giữ mãi trong một vòng lặp.",
+      "shot_type": "Wide Reverse-Swirl (Golden time loop ribbons)",
+      "has_ren": false
+    },
+    {
+      "id": "17",
+      "start": 61.5,
+      "end": 64.3,
+      "actual_dur": 2.8,
+      "vids_dur": 3,
+      "vo": "Đêm trăng vỡ năm đó, không một ai kịp rời đi.",
+      "shot_type": "Dramatic Low-Angle Flashback (Shattering sky & flying lanterns)",
+      "has_ren": false
+    },
+    {
+      "id": "18",
+      "start": 64.3,
+      "end": 68.2,
+      "actual_dur": 3.9,
+      "vids_dur": 4,
+      "vo": "Đêm đầu tiên vòng lặp bắt đầu, cả làng chìm trong tiếng khóc và sự hoảng loạn.",
+      "shot_type": "Medium Silhouette (Panicked villagers under red glow)",
+      "has_ren": false
+    },
+    {
+      "id": "19",
+      "start": 68.2,
+      "end": 70.75,
+      "actual_dur": 2.55,
+      "vids_dur": 3,
+      "vo": "Rồi đêm thứ mười, đêm thứ một trăm,",
+      "shot_type": "Extreme Close-Up (Elderly couple clasped hands)",
+      "has_ren": false
+    },
+    {
+      "id": "20",
+      "start": 70.75,
+      "end": 73.3,
+      "actual_dur": 2.55,
+      "vids_dur": 4,
+      "vo": "họ dần nhận ra mình chẳng thể xoay chuyển được kết cục.",
+      "shot_type": "Close-Up (Elderly couple serene accepting eyes)",
+      "has_ren": false
+    },
+    {
+      "id": "21",
+      "start": 73.3,
+      "end": 77.1,
+      "actual_dur": 3.8,
+      "vids_dur": 5,
+      "vo": "Vậy là họ chọn một cách khác. Nếu mãi mãi chỉ còn lại năm phút,",
+      "shot_type": "Medium Tracking (Mother tying daughter's ribbon)",
+      "has_ren": false
+    },
+    {
+      "id": "22",
+      "start": 77.1,
+      "end": 80.9,
+      "actual_dur": 3.8,
+      "vids_dur": 3,
+      "vo": "họ sẽ dùng nó để thắp đèn, ăn một bữa trọn vẹn và mỉm cười bên nhau.",
+      "shot_type": "Low-Angle Warm Street (Villagers lifting glowing carp lanterns)",
+      "has_ren": false
+    },
+    {
+      "id": "23",
+      "start": 80.9,
+      "end": 82.6,
+      "actual_dur": 1.7,
+      "vids_dur": 3,
+      "vo": "Đồng hồ điểm phút cuối.",
+      "shot_type": "Extreme Close-Up (Clock hands striking midnight flash)",
+      "has_ren": false
+    },
+    {
+      "id": "24",
+      "start": 82.6,
+      "end": 86.5,
+      "actual_dur": 3.9,
+      "vids_dur": 4,
+      "vo": "Bầu trời vỡ tan, ánh sáng đổ xuống mái ngói như một cơn mưa.",
+      "shot_type": "Epic Low-Angle Wide (Moon shattering into starlight rain)",
+      "has_ren": false
+    },
+    {
+      "id": "25",
+      "start": 86.5,
+      "end": 92.0,
+      "actual_dur": 5.5,
+      "vids_dur": 4,
+      "vo": "Cả ngôi làng dần tan vào không trung, còn cô bé chỉ đứng dậy ôm lấy tờ tranh,",
+      "shot_type": "Wide Street Dissolve (Village & lanterns turning to gold pixels)",
+      "has_ren": false
+    },
+    {
+      "id": "26",
+      "start": 92.0,
+      "end": 94.85,
+      "actual_dur": 2.85,
+      "vids_dur": 4,
+      "vo": "vẫy tay chào tôi mà không rơi một giọt nước mắt.",
+      "shot_type": "Medium Shot (Little girl waving, dissolving into golden embers)",
+      "has_ren": false
+    },
+    {
+      "id": "27",
+      "start": 94.85,
+      "end": 99.7,
+      "actual_dur": 4.85,
+      "vids_dur": 4,
+      "vo": "Tôi không thể cứu họ. Thậm chí tôi đã đến muộn cả một trăm năm.",
+      "shot_type": "Close-Up (Ren raising vintage camera to eye)",
+      "has_ren": true
+    },
+    {
+      "id": "28",
+      "start": 99.7,
+      "end": 103.35,
+      "actual_dur": 3.65,
+      "vids_dur": 4,
+      "vo": "Tôi chỉ kịp giơ máy ảnh lên, giữ lại đúng một tấm phim",
+      "shot_type": "Extreme Close-Up (Finger pressing shutter + warm flash)",
+      "has_ren": true
+    },
+    {
+      "id": "29",
+      "start": 103.35,
+      "end": 107.95,
+      "actual_dur": 4.6,
+      "vids_dur": 5,
+      "vo": "trước khi ánh đèn tắt hẳn và cả con phố biến mất không dấu vết.",
+      "shot_type": "High-Angle Wide Reveal (Empty misty clearing & mossy well)",
+      "has_ren": false
+    },
+    {
+      "id": "30",
+      "start": 107.95,
+      "end": 112.15,
+      "actual_dur": 4.2,
+      "vids_dur": 5,
+      "vo": "Tôi kẹp tấm ảnh vào cuốn sổ cũ. Đi qua nhiều thế giới,",
+      "shot_type": "Close-Up (Ren's hands placing photo in glowing notebook)",
+      "has_ren": true
+    },
+    {
+      "id": "31",
+      "start": 112.15,
+      "end": 118.5,
+      "actual_dur": 6.35,
+      "vids_dur": 5,
+      "vo": "tôi thấy có những kết cục vốn chẳng thể đổi thay, nhưng cách đi qua những phút cuối cùng luôn nằm trong tay mỗi người.",
+      "shot_type": "Over-the-Shoulder Close-Up (Ren writing in glowing notebook)",
+      "has_ren": true
+    },
+    {
+      "id": "32",
+      "start": 118.5,
+      "end": 122.1,
+      "actual_dur": 3.6,
+      "vids_dur": 5,
+      "vo": "Đêm mai, ánh đèn ở ngôi làng ấy sẽ lại sáng lên.",
+      "shot_type": "Medium Side Profile (Ren closing glowing notebook)",
+      "has_ren": true
+    },
+    {
+      "id": "33",
+      "start": 122.1,
+      "end": 125.83,
+      "actual_dur": 3.73,
+      "vids_dur": 5,
+      "vo": "Còn tôi tiếp tục bước sang thế giới sắp tắt tiếp theo.",
+      "shot_type": "Wide Rear Signature Outro (Ren walking into mist toward golden rift)",
+      "has_ren": true
+    }
+  ]
+}

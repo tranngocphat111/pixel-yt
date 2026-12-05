@@ -1,0 +1,120 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Segoe UI,54,&H00F8FAFF,&H000000FF,&H00101018,&H80000000,-1,0,0,0,100,100,0,0,1,2.5,1.2,2,40,40,270,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.08,Default,,0,0,0,,Thế giới này {\c&H006868FF&}chỉ còn đúng{\r}
+Dialogue: 0,0:00:01.10,0:00:02.10,Default,,0,0,0,,{\c&H006868FF&}năm phút{\r} nữa là biến mất.
+Dialogue: 0,0:00:02.90,0:00:03.90,Default,,0,0,0,,Ngoài đại lộ {\c&H00FFE259&}mưa đêm{\r}
+Dialogue: 0,0:00:04.00,0:00:05.38,Default,,0,0,0,,những bảng {\c&H00FFE259&}đèn neon{\r} xanh tím
+Dialogue: 0,0:00:05.40,0:00:06.60,Default,,0,0,0,,đã rã thành {\c&H00FFE259&}bụi sáng{\r}.
+Dialogue: 0,0:00:06.90,0:00:07.70,Default,,0,0,0,,Ngay góc phố
+Dialogue: 0,0:00:07.80,0:00:08.88,Default,,0,0,0,,hàng dài người vẫn đội
+Dialogue: 0,0:00:08.90,0:00:09.88,Default,,0,0,0,,mưa đứng chen
+Dialogue: 0,0:00:09.90,0:00:10.58,Default,,0,0,0,,trước một buồng máy
+Dialogue: 0,0:00:10.60,0:00:11.30,Default,,0,0,0,,kính phát sáng.
+Dialogue: 0,0:00:11.80,0:00:12.78,Default,,0,0,0,,Dòng chữ trên nóc buồng
+Dialogue: 0,0:00:12.80,0:00:13.60,Default,,0,0,0,,chạy liên tục
+Dialogue: 0,0:00:13.90,0:00:15.18,Default,,0,0,0,,{\c&H006868FF&}xóa miễn phí{\r} một ký ức
+Dialogue: 0,0:00:15.20,0:00:16.60,Default,,0,0,0,,{\c&H006868FF&}đau nhất{\r} trước khi hết giờ.
+Dialogue: 0,0:00:17.60,0:00:18.38,Default,,0,0,0,,Ai bước ra cũng thở
+Dialogue: 0,0:00:18.40,0:00:19.38,Default,,0,0,0,,phào {\c&H004CD0FF&}mỉm cười{\r}
+Dialogue: 0,0:00:19.40,0:00:20.20,Default,,0,0,0,,{\c&H00A8FF6E&}nhẹ nhõm{\r} hẳn đi.
+Dialogue: 0,0:00:21.10,0:00:21.78,Default,,0,0,0,,Tôi là {\c&H004CD0FF&}Ren{\r}
+Dialogue: 0,0:00:21.80,0:00:22.58,Default,,0,0,0,,một {\c&H004CD0FF&}nhà lữ hành{\r}
+Dialogue: 0,0:00:22.60,0:00:23.58,Default,,0,0,0,,đi qua những {\c&H00FFE259&}thế giới{\r} chỉ
+Dialogue: 0,0:00:23.60,0:00:24.60,Default,,0,0,0,,còn {\c&H006868FF&}vài phút cuối đời{\r}.
+Dialogue: 0,0:00:25.30,0:00:26.20,Default,,0,0,0,,Giữa dòng người ấy
+Dialogue: 0,0:00:26.30,0:00:27.18,Default,,0,0,0,,tôi để ý một người đàn
+Dialogue: 0,0:00:27.20,0:00:28.40,Default,,0,0,0,,ông mặc áo mưa sẫm màu.
+Dialogue: 0,0:00:28.80,0:00:29.78,Default,,0,0,0,,Vai ông ướt sũng
+Dialogue: 0,0:00:29.80,0:00:30.98,Default,,0,0,0,,tay siết chặt chiếc {\c&H004CD0FF&}kẹp tóc{\r}
+Dialogue: 0,0:00:31.00,0:00:32.00,Default,,0,0,0,,màu vàng trong túi áo.
+Dialogue: 0,0:00:32.70,0:00:33.40,Default,,0,0,0,,Tới lượt mình
+Dialogue: 0,0:00:33.50,0:00:34.28,Default,,0,0,0,,ông chậm rãi bước vào
+Dialogue: 0,0:00:34.30,0:00:35.00,Default,,0,0,0,,{\c&H00FFE259&}buồng kính{\r}
+Dialogue: 0,0:00:35.10,0:00:36.08,Default,,0,0,0,,đặt bàn tay gầy lên
+Dialogue: 0,0:00:36.10,0:00:36.70,Default,,0,0,0,,{\c&H00FFE259&}màn hình xanh{\r}.
+Dialogue: 0,0:00:37.40,0:00:38.10,Default,,0,0,0,,{\c&H006868FF&}Một phút{\r} trôi qua.
+Dialogue: 0,0:00:38.70,0:00:39.20,Default,,0,0,0,,Rồi hai phút.
+Dialogue: 0,0:00:39.80,0:00:40.78,Default,,0,0,0,,Ông vẫn đứng {\c&H006868FF&}bất động{\r}
+Dialogue: 0,0:00:40.80,0:00:42.10,Default,,0,0,0,,chẳng hề bấm nút xác nhận.
+Dialogue: 0,0:00:42.80,0:00:43.88,Default,,0,0,0,,{\c&H00FFE259&}Bầu trời{\r} đã rạn thêm nhiều
+Dialogue: 0,0:00:43.90,0:00:44.70,Default,,0,0,0,,{\c&H00FFE259&}vệt sáng tím{\r}
+Dialogue: 0,0:00:44.80,0:00:45.78,Default,,0,0,0,,người xếp sau cũng tản
+Dialogue: 0,0:00:45.80,0:00:46.10,Default,,0,0,0,,đi hết.
+Dialogue: 0,0:00:47.10,0:00:48.20,Default,,0,0,0,,Tôi bước sát lại vách kính.
+Dialogue: 0,0:00:48.40,0:00:49.68,Default,,0,0,0,,Nhìn qua lớp hơi nước mờ
+Dialogue: 0,0:00:49.70,0:00:50.40,Default,,0,0,0,,tôi khựng lại.
+Dialogue: 0,0:00:51.10,0:00:52.18,Default,,0,0,0,,Hộp lõi {\c&H006868FF&}hủy dữ liệu{\r} sau
+Dialogue: 0,0:00:52.20,0:00:53.08,Default,,0,0,0,,máy tối om
+Dialogue: 0,0:00:53.10,0:00:53.98,Default,,0,0,0,,dây dẫn bên trong đã
+Dialogue: 0,0:00:54.00,0:00:54.60,Default,,0,0,0,,ngắt từ lâu.
+Dialogue: 0,0:00:55.10,0:00:55.98,Default,,0,0,0,,Trên màn hình chẳng hề có
+Dialogue: 0,0:00:56.00,0:00:56.80,Default,,0,0,0,,{\c&H006868FF&}nút xóa{\r} nào cả.
+Dialogue: 0,0:00:57.40,0:00:58.48,Default,,0,0,0,,Chỉ hiện đúng một dòng chữ
+Dialogue: 0,0:00:58.50,0:00:59.40,Default,,0,0,0,,nhỏ sáng dịu
+Dialogue: 0,0:01:00.20,0:01:01.18,Default,,0,0,0,,nếu chỉ mang theo được một
+Dialogue: 0,0:01:01.20,0:01:02.40,Default,,0,0,0,,{\c&H004CD0FF&}ký ức{\r} sang hư vô
+Dialogue: 0,0:01:02.50,0:01:03.90,Default,,0,0,0,,bạn chọn {\c&H00A8FF6E&}giữ lại{\r} mảnh nào.
+Dialogue: 0,0:01:05.00,0:01:05.90,Default,,0,0,0,,Lúc này tôi mới hiểu.
+Dialogue: 0,0:01:06.60,0:01:07.58,Default,,0,0,0,,Tấm biển ngoài cửa chỉ để
+Dialogue: 0,0:01:07.60,0:01:08.68,Default,,0,0,0,,cư dân bớt sợ trước
+Dialogue: 0,0:01:08.70,0:01:09.30,Default,,0,0,0,,giờ {\c&H006868FF&}tận thế{\r}.
+Dialogue: 0,0:01:09.90,0:01:10.78,Default,,0,0,0,,Những người {\c&H004CD0FF&}mỉm cười{\r} bước
+Dialogue: 0,0:01:10.80,0:01:11.58,Default,,0,0,0,,ra lúc nãy
+Dialogue: 0,0:01:11.60,0:01:12.78,Default,,0,0,0,,đều vừa tự khóa lại một
+Dialogue: 0,0:01:12.80,0:01:14.00,Default,,0,0,0,,kỷ niệm {\c&H00A8FF6E&}đẹp nhất{\r} đời mình.
+Dialogue: 0,0:01:14.80,0:01:15.98,Default,,0,0,0,,Còn trước mặt ông là hàng
+Dialogue: 0,0:01:16.00,0:01:17.18,Default,,0,0,0,,chục thước phim ngắn về một
+Dialogue: 0,0:01:17.20,0:01:17.80,Default,,0,0,0,,{\c&H004CD0FF&}cô bé{\r} con.
+Dialogue: 0,0:01:18.60,0:01:19.38,Default,,0,0,0,,Bữa {\c&H004CD0FF&}sinh nhật{\r} nhỏ trong
+Dialogue: 0,0:01:19.40,0:01:20.00,Default,,0,0,0,,căn bếp ấm.
+Dialogue: 0,0:01:20.60,0:01:21.78,Default,,0,0,0,,Buổi chiều hai cha con che
+Dialogue: 0,0:01:21.80,0:01:22.80,Default,,0,0,0,,chung chiếc ô dưới mưa.
+Dialogue: 0,0:01:23.40,0:01:24.58,Default,,0,0,0,,Cả {\c&H006868FF&}lần cuối{\r} ông nắm bàn
+Dialogue: 0,0:01:24.60,0:01:25.98,Default,,0,0,0,,tay bé xíu của {\c&H004CD0FF&}con gái{\r}
+Dialogue: 0,0:01:26.00,0:01:27.20,Default,,0,0,0,,trước khi xa nhau {\c&H006868FF&}mãi mãi{\r}.
+Dialogue: 0,0:01:27.90,0:01:29.28,Default,,0,0,0,,Ông đứng lặng mãi vì mảnh
+Dialogue: 0,0:01:29.30,0:01:30.48,Default,,0,0,0,,nào cũng {\c&H00A8FF6E&}quá quý{\r}
+Dialogue: 0,0:01:30.50,0:01:31.70,Default,,0,0,0,,chẳng nỡ bỏ lại điều gì.
+Dialogue: 0,0:01:32.40,0:01:33.38,Default,,0,0,0,,{\c&H004CD0FF&}Đồng hồ{\r} trên nóc phố chỉ
+Dialogue: 0,0:01:33.40,0:01:34.60,Default,,0,0,0,,còn chưa đầy {\c&H006868FF&}ba mươi giây{\r}.
+Dialogue: 0,0:01:35.00,0:01:36.20,Default,,0,0,0,,Mưa ngừng rơi
+Dialogue: 0,0:01:36.30,0:01:37.28,Default,,0,0,0,,từng giọt nước tách lên
+Dialogue: 0,0:01:37.30,0:01:38.90,Default,,0,0,0,,không trung thành {\c&H00FFE259&}hạt sáng xanh{\r}.
+Dialogue: 0,0:01:39.60,0:01:41.00,Default,,0,0,0,,Người đàn ông khẽ {\c&H004CD0FF&}mỉm cười{\r}
+Dialogue: 0,0:01:41.30,0:01:42.28,Default,,0,0,0,,áp chiếc {\c&H004CD0FF&}kẹp tóc vàng{\r}
+Dialogue: 0,0:01:42.30,0:01:42.88,Default,,0,0,0,,lên ngực
+Dialogue: 0,0:01:42.90,0:01:43.98,Default,,0,0,0,,rồi chạm vào khung hình
+Dialogue: 0,0:01:44.00,0:01:44.50,Default,,0,0,0,,ở giữa.
+Dialogue: 0,0:01:44.80,0:01:46.38,Default,,0,0,0,,Lần cô bé {\c&H00A8FF6E&}cười tươi{\r} vẫy
+Dialogue: 0,0:01:46.40,0:01:47.28,Default,,0,0,0,,tay chào cha dưới cơn
+Dialogue: 0,0:01:47.30,0:01:48.00,Default,,0,0,0,,{\c&H00FFE259&}mưa đầu mùa{\r}.
+Dialogue: 0,0:01:48.60,0:01:49.98,Default,,0,0,0,,Cả {\c&H00FFE259&}buồng kính{\r} bừng lên thứ
+Dialogue: 0,0:01:50.00,0:01:51.08,Default,,0,0,0,,{\c&H004CD0FF&}ánh sáng vàng ấm{\r} giữa màn
+Dialogue: 0,0:01:51.10,0:01:52.10,Default,,0,0,0,,đêm đang {\c&H006868FF&}tan dần{\r}.
+Dialogue: 0,0:01:52.70,0:01:53.80,Default,,0,0,0,,Tôi giơ {\c&H004CD0FF&}máy ảnh{\r} lên
+Dialogue: 0,0:01:53.90,0:01:55.18,Default,,0,0,0,,bấm {\c&H00A8FF6E&}giữ lại{\r} đúng một tấm
+Dialogue: 0,0:01:55.20,0:01:56.68,Default,,0,0,0,,phim {\c&H00FFE259&}khoảnh khắc{\r} ông nhắm
+Dialogue: 0,0:01:56.70,0:01:57.40,Default,,0,0,0,,mắt {\c&H00A8FF6E&}bình yên{\r}.
+Dialogue: 0,0:01:58.20,0:01:59.10,Default,,0,0,0,,{\c&H00FFE259&}Đèn neon{\r} vụt tắt
+Dialogue: 0,0:01:59.80,0:02:00.98,Default,,0,0,0,,cả {\c&H00FFE259&}đại lộ{\r} hóa bụi
+Dialogue: 0,0:02:01.00,0:02:01.80,Default,,0,0,0,,sáng {\c&H00FFE259&}lặng thinh{\r}.
+Dialogue: 0,0:02:02.90,0:02:03.88,Default,,0,0,0,,Tôi kẹp {\c&H004CD0FF&}tấm ảnh{\r} vào
+Dialogue: 0,0:02:03.90,0:02:04.50,Default,,0,0,0,,{\c&H004CD0FF&}cuốn sổ cũ{\r}.
+Dialogue: 0,0:02:05.10,0:02:06.18,Default,,0,0,0,,Thứ con người muốn mang theo
+Dialogue: 0,0:02:06.20,0:02:07.10,Default,,0,0,0,,tới {\c&H006868FF&}giây cuối cùng{\r}
+Dialogue: 0,0:02:07.20,0:02:08.18,Default,,0,0,0,,thường lại chính là {\c&H004CD0FF&}nỗi nhớ{\r}
+Dialogue: 0,0:02:08.20,0:02:09.10,Default,,0,0,0,,từng làm họ {\c&H006868FF&}đau nhất{\r}.
+Dialogue: 0,0:02:09.80,0:02:11.40,Default,,0,0,0,,Còn tôi khép sổ lại
+Dialogue: 0,0:02:11.50,0:02:12.78,Default,,0,0,0,,bước tiếp sang {\c&H00FFE259&}thế giới{\r} sắp
+Dialogue: 0,0:02:12.80,0:02:13.40,Default,,0,0,0,,tắt tiếp theo.

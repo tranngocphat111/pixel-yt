@@ -1,0 +1,4257 @@
+{
+  "id": "v1_ChctLTBUYTQyS0lhNno2OTRQNUxhM2lBaxIXLS0wVGE0MktJYTZ6Njk0UDVMYTNpQWs",
+  "status": "completed",
+  "usage": {
+    "total_tokens": 3994,
+    "total_input_tokens": 3349,
+    "input_tokens_by_modality": [
+      {
+        "modality": "audio",
+        "tokens": 3348
+      },
+      {
+        "modality": "text",
+        "tokens": 1
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 645,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 0,
+    "initial_input_tokens": 3349
+  },
+  "created": "2026-12-05T10:57:05Z",
+  "updated": "2026-12-05T10:57:05Z",
+  "service_tier": "standard",
+  "steps": [
+    {
+      "content": [
+        {
+          "text": "Thế giới này chỉ còn đúng 5 phút nữa là biến mất. Giữa quảng trường mùa thu nắng vàng, bầu trời xanh đã rã thành từng mảng sáng như giấy trắng, lá phong đỏ ngừng rơi, lơ lửng giữa không trung. Người dân quanh phố đã về nhà hết, duy chỉ còn một sạp hoa gỗ nhỏ ngoài góc sân vẫn mở. Sau quầy trống, một cậu bé đội mũ nồi xanh vẫn đứng nghiêm chỉnh, tay ôm chặt bông hướng dương cuối cùng không chịu rời đi. Tôi là Ren, một nhà lữ hành đi qua những thế giới chỉ còn vài phút cuối đời. Bước qua thảm lá đỏ, tôi tiến lại gần sạp hoa. Trên bàn gỗ chỉ còn chiếc lọ trống và hai đồng xu đồng cũ đặt ngay ngắn bên cạnh. Cậu bé cứ dõi mắt ra cổng quảng trường, thi thoảng cậu lại siết chặt hai đồng xu trong tay. Tôi tự hỏi lúc thành phố sắp tắt hẳn, cậu còn cố đợi vị khách nào nữa. Nhưng vừa liếc sang tấm bảng phấn bên hông sạp hoa, tôi khựng lại. Trên mặt gỗ đen là một bức vẽ phấn trắng nguệch ngoạc nhưng rất rõ. Hình một chàng trai tóc rối, quàng chiếc khăn len màu cam dài và đeo máy ảnh phim trước ngực. Bên cạnh ghi mấy chữ nắng nót, Đợi trả tiền thừa cho anh lữ hành quên ví. Tôi đứng sững lại, vô thức chạm tay lên chiếc khăn cam trên cổ mình. Tôi chắc chắn đây là lần đầu tiên mình tới thế giới này. Trong cuốn sổ da cũ cũng chưa từng có trang nào ghi về quảng trường mùa thu ở đây. Thế mà khi tôi bước lại gần hơn, mắt cậu bé lập tức sáng bừng. Cậu chạy vòng qua quầy gỗ, rạng rỡ đặt vào tay tôi hai đồng xu ấm nóng cùng bông hướng dương rực vàng. Nhiều năm trước có một người lữ hành mặc áo choàng tối, quàng khăn cam giống hệt tôi, từng ghé mua hoa rồi vội đi mất mà quên nhận tiền thừa. Cậu bé đã giữ hai đồng xu ấy suốt nhiều mùa thu, nhất quyết đợi tới 5 phút cuối để trả lại cho trọn lời hứa. Bầu trời xanh phía trên vỡ thành ngàn vạn mảnh nắng lấp lánh. Cậu bé vẫy tay chào tôi thật tươi rồi chạy vụt về ngôi nhà cuối phố, nơi mẹ cậu đang đợi. Tôi giơ máy ảnh lên, bấm giữ lại đúng một tấm phim, khoảnh khắc sạp hoa rực nắng bên tấm bảng phấn trước khi quảng trường quá bụi lá vàng tan biến. Tôi kẹp tấm ảnh cùng cánh hoa hướng dương vào cuốn sổ cũ, nhưng lần này tay tôi hơi dừng lại. Nếu đây là lần đầu tôi đến, người lữ hành khăn cam năm ấy rốt cuộc là ai? Có những lời hứa nhỏ bé đến mức người lớn đã quên, nhưng với ai đó lại đủ để giữ trọn niềm tin tới giây cuối cùng. Còn tôi khép sổ lại, bước tiếp sang thế giới sắp tắt tiếp theo.",
+          "annotations": [
+            {
+              "start_index": 0,
+              "end_index": 5,
+              "text": "Thế",
+              "start_offset": "0s",
+              "end_offset": "0.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 6,
+              "end_index": 12,
+              "text": "giới",
+              "start_offset": "0.100s",
+              "end_offset": "0.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 13,
+              "end_index": 17,
+              "text": "này",
+              "start_offset": "0.300s",
+              "end_offset": "0.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 18,
+              "end_index": 23,
+              "text": "chỉ",
+              "start_offset": "0.600s",
+              "end_offset": "0.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 24,
+              "end_index": 28,
+              "text": "còn",
+              "start_offset": "0.700s",
+              "end_offset": "0.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 29,
+              "end_index": 35,
+              "text": "đúng",
+              "start_offset": "0.900s",
+              "end_offset": "1.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 36,
+              "end_index": 37,
+              "text": "5",
+              "start_offset": "1.200s",
+              "end_offset": "1.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 38,
+              "end_index": 43,
+              "text": "phút",
+              "start_offset": "1.400s",
+              "end_offset": "1.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 44,
+              "end_index": 49,
+              "text": "nữa",
+              "start_offset": "1.600s",
+              "end_offset": "1.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 50,
+              "end_index": 53,
+              "text": "là",
+              "start_offset": "1.800s",
+              "end_offset": "2s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 54,
+              "end_index": 60,
+              "text": "biến",
+              "start_offset": "2s",
+              "end_offset": "2.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 61,
+              "end_index": 67,
+              "text": "mất.",
+              "start_offset": "2.100s",
+              "end_offset": "2.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 68,
+              "end_index": 74,
+              "text": "Giữa",
+              "start_offset": "2.800s",
+              "end_offset": "3s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 75,
+              "end_index": 82,
+              "text": "quảng",
+              "start_offset": "3s",
+              "end_offset": "3.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 83,
+              "end_index": 92,
+              "text": "trường",
+              "start_offset": "3.200s",
+              "end_offset": "3.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 93,
+              "end_index": 97,
+              "text": "mùa",
+              "start_offset": "3.500s",
+              "end_offset": "3.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 98,
+              "end_index": 101,
+              "text": "thu",
+              "start_offset": "3.600s",
+              "end_offset": "3.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 102,
+              "end_index": 108,
+              "text": "nắng",
+              "start_offset": "3.800s",
+              "end_offset": "4.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 109,
+              "end_index": 115,
+              "text": "vàng,",
+              "start_offset": "4.100s",
+              "end_offset": "4.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 116,
+              "end_index": 121,
+              "text": "bầu",
+              "start_offset": "4.700s",
+              "end_offset": "4.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 122,
+              "end_index": 128,
+              "text": "trời",
+              "start_offset": "4.800s",
+              "end_offset": "5s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 129,
+              "end_index": 133,
+              "text": "xanh",
+              "start_offset": "5s",
+              "end_offset": "5.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 134,
+              "end_index": 138,
+              "text": "đã",
+              "start_offset": "5.200s",
+              "end_offset": "5.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 139,
+              "end_index": 142,
+              "text": "rã",
+              "start_offset": "5.400s",
+              "end_offset": "5.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 143,
+              "end_index": 149,
+              "text": "thành",
+              "start_offset": "5.700s",
+              "end_offset": "6s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 150,
+              "end_index": 156,
+              "text": "từng",
+              "start_offset": "6s",
+              "end_offset": "6.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 157,
+              "end_index": 163,
+              "text": "mảng",
+              "start_offset": "6.200s",
+              "end_offset": "6.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 164,
+              "end_index": 169,
+              "text": "sáng",
+              "start_offset": "6.500s",
+              "end_offset": "6.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 170,
+              "end_index": 174,
+              "text": "như",
+              "start_offset": "6.800s",
+              "end_offset": "6.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 175,
+              "end_index": 181,
+              "text": "giấy",
+              "start_offset": "6.800s",
+              "end_offset": "7s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 182,
+              "end_index": 190,
+              "text": "trắng,",
+              "start_offset": "7s",
+              "end_offset": "7.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 191,
+              "end_index": 194,
+              "text": "lá",
+              "start_offset": "7.800s",
+              "end_offset": "7.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 195,
+              "end_index": 200,
+              "text": "phong",
+              "start_offset": "7.900s",
+              "end_offset": "8.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 201,
+              "end_index": 206,
+              "text": "đỏ",
+              "start_offset": "8.200s",
+              "end_offset": "8.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 207,
+              "end_index": 214,
+              "text": "ngừng",
+              "start_offset": "8.400s",
+              "end_offset": "8.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 215,
+              "end_index": 220,
+              "text": "rơi,",
+              "start_offset": "8.600s",
+              "end_offset": "9.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 221,
+              "end_index": 224,
+              "text": "lơ",
+              "start_offset": "9.200s",
+              "end_offset": "9.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 225,
+              "end_index": 231,
+              "text": "lửng",
+              "start_offset": "9.600s",
+              "end_offset": "9.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 232,
+              "end_index": 238,
+              "text": "giữa",
+              "start_offset": "9.800s",
+              "end_offset": "10s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 239,
+              "end_index": 245,
+              "text": "không",
+              "start_offset": "10s",
+              "end_offset": "10.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 246,
+              "end_index": 252,
+              "text": "trung.",
+              "start_offset": "10.300s",
+              "end_offset": "10.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 253,
+              "end_index": 261,
+              "text": "Người",
+              "start_offset": "11.300s",
+              "end_offset": "11.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 262,
+              "end_index": 266,
+              "text": "dân",
+              "start_offset": "11.400s",
+              "end_offset": "11.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 267,
+              "end_index": 272,
+              "text": "quanh",
+              "start_offset": "11.600s",
+              "end_offset": "11.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 273,
+              "end_index": 278,
+              "text": "phố",
+              "start_offset": "11.800s",
+              "end_offset": "12.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 279,
+              "end_index": 283,
+              "text": "đã",
+              "start_offset": "12.100s",
+              "end_offset": "12.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 284,
+              "end_index": 288,
+              "text": "về",
+              "start_offset": "12.200s",
+              "end_offset": "12.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 289,
+              "end_index": 293,
+              "text": "nhà",
+              "start_offset": "12.400s",
+              "end_offset": "12.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 294,
+              "end_index": 300,
+              "text": "hết,",
+              "start_offset": "12.600s",
+              "end_offset": "12.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 301,
+              "end_index": 304,
+              "text": "duy",
+              "start_offset": "13.400s",
+              "end_offset": "13.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 305,
+              "end_index": 310,
+              "text": "chỉ",
+              "start_offset": "13.600s",
+              "end_offset": "13.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 311,
+              "end_index": 315,
+              "text": "còn",
+              "start_offset": "13.700s",
+              "end_offset": "13.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 316,
+              "end_index": 321,
+              "text": "một",
+              "start_offset": "13.900s",
+              "end_offset": "14.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 322,
+              "end_index": 327,
+              "text": "sạp",
+              "start_offset": "14.100s",
+              "end_offset": "14.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 328,
+              "end_index": 331,
+              "text": "hoa",
+              "start_offset": "14.400s",
+              "end_offset": "14.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 332,
+              "end_index": 336,
+              "text": "gỗ",
+              "start_offset": "14.600s",
+              "end_offset": "14.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 337,
+              "end_index": 342,
+              "text": "nhỏ",
+              "start_offset": "14.800s",
+              "end_offset": "15.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 343,
+              "end_index": 349,
+              "text": "ngoài",
+              "start_offset": "15.100s",
+              "end_offset": "15.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 350,
+              "end_index": 354,
+              "text": "góc",
+              "start_offset": "15.300s",
+              "end_offset": "15.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 355,
+              "end_index": 359,
+              "text": "sân",
+              "start_offset": "15.400s",
+              "end_offset": "15.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 360,
+              "end_index": 365,
+              "text": "vẫn",
+              "start_offset": "15.700s",
+              "end_offset": "15.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 366,
+              "end_index": 371,
+              "text": "mở.",
+              "start_offset": "15.800s",
+              "end_offset": "16.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 372,
+              "end_index": 375,
+              "text": "Sau",
+              "start_offset": "16.900s",
+              "end_offset": "17s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 376,
+              "end_index": 382,
+              "text": "quầy",
+              "start_offset": "17s",
+              "end_offset": "17.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 383,
+              "end_index": 391,
+              "text": "trống,",
+              "start_offset": "17.200s",
+              "end_offset": "17.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 392,
+              "end_index": 397,
+              "text": "một",
+              "start_offset": "17.700s",
+              "end_offset": "17.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 398,
+              "end_index": 403,
+              "text": "cậu",
+              "start_offset": "17.800s",
+              "end_offset": "18s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 404,
+              "end_index": 407,
+              "text": "bé",
+              "start_offset": "18s",
+              "end_offset": "18.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 408,
+              "end_index": 414,
+              "text": "đội",
+              "start_offset": "18.200s",
+              "end_offset": "18.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 415,
+              "end_index": 418,
+              "text": "mũ",
+              "start_offset": "18.400s",
+              "end_offset": "18.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 419,
+              "end_index": 424,
+              "text": "nồi",
+              "start_offset": "18.500s",
+              "end_offset": "18.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 425,
+              "end_index": 429,
+              "text": "xanh",
+              "start_offset": "18.700s",
+              "end_offset": "19s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 430,
+              "end_index": 435,
+              "text": "vẫn",
+              "start_offset": "19s",
+              "end_offset": "19.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 436,
+              "end_index": 443,
+              "text": "đứng",
+              "start_offset": "19.100s",
+              "end_offset": "19.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 444,
+              "end_index": 451,
+              "text": "nghiêm",
+              "start_offset": "19.300s",
+              "end_offset": "19.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 452,
+              "end_index": 460,
+              "text": "chỉnh,",
+              "start_offset": "19.600s",
+              "end_offset": "20.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 461,
+              "end_index": 464,
+              "text": "tay",
+              "start_offset": "20.100s",
+              "end_offset": "20.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 465,
+              "end_index": 468,
+              "text": "ôm",
+              "start_offset": "20.400s",
+              "end_offset": "20.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 469,
+              "end_index": 475,
+              "text": "chặt",
+              "start_offset": "20.600s",
+              "end_offset": "20.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 476,
+              "end_index": 481,
+              "text": "bông",
+              "start_offset": "20.800s",
+              "end_offset": "21s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 482,
+              "end_index": 490,
+              "text": "hướng",
+              "start_offset": "21s",
+              "end_offset": "21.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 491,
+              "end_index": 498,
+              "text": "dương",
+              "start_offset": "21.200s",
+              "end_offset": "21.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 499,
+              "end_index": 505,
+              "text": "cuối",
+              "start_offset": "21.300s",
+              "end_offset": "21.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 506,
+              "end_index": 511,
+              "text": "cùng",
+              "start_offset": "21.500s",
+              "end_offset": "21.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 512,
+              "end_index": 518,
+              "text": "không",
+              "start_offset": "21.800s",
+              "end_offset": "22.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 519,
+              "end_index": 525,
+              "text": "chịu",
+              "start_offset": "22.100s",
+              "end_offset": "22.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 526,
+              "end_index": 531,
+              "text": "rời",
+              "start_offset": "22.300s",
+              "end_offset": "22.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 532,
+              "end_index": 536,
+              "text": "đi.",
+              "start_offset": "22.500s",
+              "end_offset": "22.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 537,
+              "end_index": 541,
+              "text": "Tôi",
+              "start_offset": "23.600s",
+              "end_offset": "23.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 542,
+              "end_index": 545,
+              "text": "là",
+              "start_offset": "23.700s",
+              "end_offset": "23.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 546,
+              "end_index": 550,
+              "text": "Ren,",
+              "start_offset": "23.800s",
+              "end_offset": "24.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 551,
+              "end_index": 556,
+              "text": "một",
+              "start_offset": "24.500s",
+              "end_offset": "24.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 557,
+              "end_index": 561,
+              "text": "nhà",
+              "start_offset": "24.700s",
+              "end_offset": "24.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 562,
+              "end_index": 566,
+              "text": "lữ",
+              "start_offset": "24.800s",
+              "end_offset": "24.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 567,
+              "end_index": 572,
+              "text": "hành",
+              "start_offset": "24.900s",
+              "end_offset": "25.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 573,
+              "end_index": 576,
+              "text": "đi",
+              "start_offset": "25.300s",
+              "end_offset": "25.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 577,
+              "end_index": 580,
+              "text": "qua",
+              "start_offset": "25.400s",
+              "end_offset": "25.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 581,
+              "end_index": 588,
+              "text": "những",
+              "start_offset": "25.600s",
+              "end_offset": "25.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 589,
+              "end_index": 594,
+              "text": "thế",
+              "start_offset": "25.700s",
+              "end_offset": "25.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 595,
+              "end_index": 601,
+              "text": "giới",
+              "start_offset": "25.800s",
+              "end_offset": "26.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 602,
+              "end_index": 607,
+              "text": "chỉ",
+              "start_offset": "26.100s",
+              "end_offset": "26.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 608,
+              "end_index": 612,
+              "text": "còn",
+              "start_offset": "26.200s",
+              "end_offset": "26.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 613,
+              "end_index": 617,
+              "text": "vài",
+              "start_offset": "26.500s",
+              "end_offset": "26.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 618,
+              "end_index": 623,
+              "text": "phút",
+              "start_offset": "26.700s",
+              "end_offset": "26.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 624,
+              "end_index": 630,
+              "text": "cuối",
+              "start_offset": "26.900s",
+              "end_offset": "27.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 631,
+              "end_index": 638,
+              "text": "đời.",
+              "start_offset": "27.100s",
+              "end_offset": "27.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 639,
+              "end_index": 646,
+              "text": "Bước",
+              "start_offset": "28.300s",
+              "end_offset": "28.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 647,
+              "end_index": 650,
+              "text": "qua",
+              "start_offset": "28.400s",
+              "end_offset": "28.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 651,
+              "end_index": 657,
+              "text": "thảm",
+              "start_offset": "28.600s",
+              "end_offset": "28.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 658,
+              "end_index": 661,
+              "text": "lá",
+              "start_offset": "28.800s",
+              "end_offset": "28.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 662,
+              "end_index": 668,
+              "text": "đỏ,",
+              "start_offset": "28.900s",
+              "end_offset": "29.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 669,
+              "end_index": 673,
+              "text": "tôi",
+              "start_offset": "29.500s",
+              "end_offset": "29.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 674,
+              "end_index": 680,
+              "text": "tiến",
+              "start_offset": "29.600s",
+              "end_offset": "29.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 681,
+              "end_index": 686,
+              "text": "lại",
+              "start_offset": "29.800s",
+              "end_offset": "29.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 687,
+              "end_index": 692,
+              "text": "gần",
+              "start_offset": "29.900s",
+              "end_offset": "30.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 693,
+              "end_index": 698,
+              "text": "sạp",
+              "start_offset": "30.100s",
+              "end_offset": "30.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 699,
+              "end_index": 703,
+              "text": "hoa.",
+              "start_offset": "30.300s",
+              "end_offset": "30.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 704,
+              "end_index": 709,
+              "text": "Trên",
+              "start_offset": "31.300s",
+              "end_offset": "31.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 710,
+              "end_index": 714,
+              "text": "bàn",
+              "start_offset": "31.400s",
+              "end_offset": "31.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 715,
+              "end_index": 719,
+              "text": "gỗ",
+              "start_offset": "31.600s",
+              "end_offset": "31.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 720,
+              "end_index": 725,
+              "text": "chỉ",
+              "start_offset": "31.900s",
+              "end_offset": "32s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 726,
+              "end_index": 730,
+              "text": "còn",
+              "start_offset": "32s",
+              "end_offset": "32.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 731,
+              "end_index": 738,
+              "text": "chiếc",
+              "start_offset": "32.200s",
+              "end_offset": "32.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 739,
+              "end_index": 743,
+              "text": "lọ",
+              "start_offset": "32.400s",
+              "end_offset": "32.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 744,
+              "end_index": 751,
+              "text": "trống",
+              "start_offset": "32.500s",
+              "end_offset": "33s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 752,
+              "end_index": 755,
+              "text": "và",
+              "start_offset": "33.100s",
+              "end_offset": "33.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 756,
+              "end_index": 759,
+              "text": "hai",
+              "start_offset": "33.200s",
+              "end_offset": "33.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 760,
+              "end_index": 767,
+              "text": "đồng",
+              "start_offset": "33.400s",
+              "end_offset": "33.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 768,
+              "end_index": 770,
+              "text": "xu",
+              "start_offset": "33.600s",
+              "end_offset": "33.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 771,
+              "end_index": 778,
+              "text": "đồng",
+              "start_offset": "33.800s",
+              "end_offset": "34s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 779,
+              "end_index": 782,
+              "text": "cũ",
+              "start_offset": "34s",
+              "end_offset": "34.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 783,
+              "end_index": 789,
+              "text": "đặt",
+              "start_offset": "34.300s",
+              "end_offset": "34.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 790,
+              "end_index": 794,
+              "text": "ngay",
+              "start_offset": "34.500s",
+              "end_offset": "34.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 795,
+              "end_index": 801,
+              "text": "ngắn",
+              "start_offset": "34.700s",
+              "end_offset": "34.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 802,
+              "end_index": 806,
+              "text": "bên",
+              "start_offset": "34.900s",
+              "end_offset": "35s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 807,
+              "end_index": 814,
+              "text": "cạnh.",
+              "start_offset": "35s",
+              "end_offset": "35.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 815,
+              "end_index": 820,
+              "text": "Cậu",
+              "start_offset": "36.100s",
+              "end_offset": "36.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 821,
+              "end_index": 824,
+              "text": "bé",
+              "start_offset": "36.200s",
+              "end_offset": "36.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 825,
+              "end_index": 829,
+              "text": "cứ",
+              "start_offset": "36.500s",
+              "end_offset": "36.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 830,
+              "end_index": 834,
+              "text": "dõi",
+              "start_offset": "36.600s",
+              "end_offset": "36.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 835,
+              "end_index": 840,
+              "text": "mắt",
+              "start_offset": "36.900s",
+              "end_offset": "37.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 841,
+              "end_index": 843,
+              "text": "ra",
+              "start_offset": "37.100s",
+              "end_offset": "37.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 844,
+              "end_index": 850,
+              "text": "cổng",
+              "start_offset": "37.200s",
+              "end_offset": "37.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 851,
+              "end_index": 858,
+              "text": "quảng",
+              "start_offset": "37.400s",
+              "end_offset": "37.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 859,
+              "end_index": 869,
+              "text": "trường,",
+              "start_offset": "37.600s",
+              "end_offset": "38s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 870,
+              "end_index": 873,
+              "text": "thi",
+              "start_offset": "38.200s",
+              "end_offset": "38.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 874,
+              "end_index": 882,
+              "text": "thoảng",
+              "start_offset": "38.300s",
+              "end_offset": "38.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 883,
+              "end_index": 888,
+              "text": "cậu",
+              "start_offset": "38.600s",
+              "end_offset": "38.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 889,
+              "end_index": 894,
+              "text": "lại",
+              "start_offset": "38.700s",
+              "end_offset": "38.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 895,
+              "end_index": 901,
+              "text": "siết",
+              "start_offset": "38.900s",
+              "end_offset": "39.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 902,
+              "end_index": 908,
+              "text": "chặt",
+              "start_offset": "39.100s",
+              "end_offset": "39.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 909,
+              "end_index": 912,
+              "text": "hai",
+              "start_offset": "39.400s",
+              "end_offset": "39.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 913,
+              "end_index": 920,
+              "text": "đồng",
+              "start_offset": "39.500s",
+              "end_offset": "39.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 921,
+              "end_index": 923,
+              "text": "xu",
+              "start_offset": "39.600s",
+              "end_offset": "39.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 924,
+              "end_index": 929,
+              "text": "trong",
+              "start_offset": "39.800s",
+              "end_offset": "40s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 930,
+              "end_index": 934,
+              "text": "tay.",
+              "start_offset": "40s",
+              "end_offset": "40.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 935,
+              "end_index": 939,
+              "text": "Tôi",
+              "start_offset": "40.800s",
+              "end_offset": "40.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 940,
+              "end_index": 944,
+              "text": "tự",
+              "start_offset": "40.900s",
+              "end_offset": "41.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 945,
+              "end_index": 950,
+              "text": "hỏi",
+              "start_offset": "41.100s",
+              "end_offset": "41.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 951,
+              "end_index": 955,
+              "text": "lúc",
+              "start_offset": "41.500s",
+              "end_offset": "41.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 956,
+              "end_index": 962,
+              "text": "thành",
+              "start_offset": "41.600s",
+              "end_offset": "41.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 963,
+              "end_index": 968,
+              "text": "phố",
+              "start_offset": "41.800s",
+              "end_offset": "42.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 969,
+              "end_index": 974,
+              "text": "sắp",
+              "start_offset": "42.100s",
+              "end_offset": "42.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 975,
+              "end_index": 980,
+              "text": "tắt",
+              "start_offset": "42.300s",
+              "end_offset": "42.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 981,
+              "end_index": 987,
+              "text": "hẳn,",
+              "start_offset": "42.500s",
+              "end_offset": "43s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 988,
+              "end_index": 993,
+              "text": "cậu",
+              "start_offset": "43s",
+              "end_offset": "43.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 994,
+              "end_index": 998,
+              "text": "còn",
+              "start_offset": "43.200s",
+              "end_offset": "43.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 999,
+              "end_index": 1003,
+              "text": "cố",
+              "start_offset": "43.400s",
+              "end_offset": "43.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1004,
+              "end_index": 1010,
+              "text": "đợi",
+              "start_offset": "43.600s",
+              "end_offset": "43.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1011,
+              "end_index": 1015,
+              "text": "vị",
+              "start_offset": "43.800s",
+              "end_offset": "43.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1016,
+              "end_index": 1022,
+              "text": "khách",
+              "start_offset": "43.900s",
+              "end_offset": "44.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1023,
+              "end_index": 1027,
+              "text": "nào",
+              "start_offset": "44.100s",
+              "end_offset": "44.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1028,
+              "end_index": 1034,
+              "text": "nữa.",
+              "start_offset": "44.300s",
+              "end_offset": "44.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1035,
+              "end_index": 1041,
+              "text": "Nhưng",
+              "start_offset": "45.400s",
+              "end_offset": "45.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1042,
+              "end_index": 1047,
+              "text": "vừa",
+              "start_offset": "45.700s",
+              "end_offset": "46s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1048,
+              "end_index": 1054,
+              "text": "liếc",
+              "start_offset": "46s",
+              "end_offset": "46.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1055,
+              "end_index": 1059,
+              "text": "sang",
+              "start_offset": "46.200s",
+              "end_offset": "46.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1060,
+              "end_index": 1065,
+              "text": "tấm",
+              "start_offset": "46.400s",
+              "end_offset": "46.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1066,
+              "end_index": 1072,
+              "text": "bảng",
+              "start_offset": "46.500s",
+              "end_offset": "46.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1073,
+              "end_index": 1079,
+              "text": "phấn",
+              "start_offset": "46.700s",
+              "end_offset": "46.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1080,
+              "end_index": 1084,
+              "text": "bên",
+              "start_offset": "46.900s",
+              "end_offset": "47s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1085,
+              "end_index": 1090,
+              "text": "hông",
+              "start_offset": "47s",
+              "end_offset": "47.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1091,
+              "end_index": 1096,
+              "text": "sạp",
+              "start_offset": "47.200s",
+              "end_offset": "47.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1097,
+              "end_index": 1101,
+              "text": "hoa,",
+              "start_offset": "47.400s",
+              "end_offset": "47.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1102,
+              "end_index": 1106,
+              "text": "tôi",
+              "start_offset": "47.900s",
+              "end_offset": "48s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1107,
+              "end_index": 1114,
+              "text": "khựng",
+              "start_offset": "48s",
+              "end_offset": "48.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1115,
+              "end_index": 1121,
+              "text": "lại.",
+              "start_offset": "48.300s",
+              "end_offset": "48.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1122,
+              "end_index": 1127,
+              "text": "Trên",
+              "start_offset": "49.500s",
+              "end_offset": "49.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1128,
+              "end_index": 1133,
+              "text": "mặt",
+              "start_offset": "49.600s",
+              "end_offset": "49.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1134,
+              "end_index": 1138,
+              "text": "gỗ",
+              "start_offset": "49.700s",
+              "end_offset": "49.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1139,
+              "end_index": 1143,
+              "text": "đen",
+              "start_offset": "49.900s",
+              "end_offset": "50.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1144,
+              "end_index": 1147,
+              "text": "là",
+              "start_offset": "50.300s",
+              "end_offset": "50.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1148,
+              "end_index": 1153,
+              "text": "một",
+              "start_offset": "50.400s",
+              "end_offset": "50.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1154,
+              "end_index": 1159,
+              "text": "bức",
+              "start_offset": "50.600s",
+              "end_offset": "50.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1160,
+              "end_index": 1164,
+              "text": "vẽ",
+              "start_offset": "50.800s",
+              "end_offset": "51s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1165,
+              "end_index": 1171,
+              "text": "phấn",
+              "start_offset": "51s",
+              "end_offset": "51.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1172,
+              "end_index": 1179,
+              "text": "trắng",
+              "start_offset": "51.200s",
+              "end_offset": "51.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1180,
+              "end_index": 1188,
+              "text": "nguệch",
+              "start_offset": "51.400s",
+              "end_offset": "51.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1189,
+              "end_index": 1196,
+              "text": "ngoạc",
+              "start_offset": "51.700s",
+              "end_offset": "52.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1197,
+              "end_index": 1203,
+              "text": "nhưng",
+              "start_offset": "52.100s",
+              "end_offset": "52.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1204,
+              "end_index": 1209,
+              "text": "rất",
+              "start_offset": "52.400s",
+              "end_offset": "52.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1210,
+              "end_index": 1214,
+              "text": "rõ.",
+              "start_offset": "52.600s",
+              "end_offset": "52.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1215,
+              "end_index": 1220,
+              "text": "Hình",
+              "start_offset": "53.500s",
+              "end_offset": "53.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1221,
+              "end_index": 1226,
+              "text": "một",
+              "start_offset": "53.600s",
+              "end_offset": "53.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1227,
+              "end_index": 1233,
+              "text": "chàng",
+              "start_offset": "53.800s",
+              "end_offset": "53.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1234,
+              "end_index": 1238,
+              "text": "trai",
+              "start_offset": "53.900s",
+              "end_offset": "54.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1239,
+              "end_index": 1243,
+              "text": "tóc",
+              "start_offset": "54.100s",
+              "end_offset": "54.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1244,
+              "end_index": 1250,
+              "text": "rối,",
+              "start_offset": "54.300s",
+              "end_offset": "54.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1251,
+              "end_index": 1257,
+              "text": "quàng",
+              "start_offset": "54.800s",
+              "end_offset": "55.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1258,
+              "end_index": 1265,
+              "text": "chiếc",
+              "start_offset": "55.100s",
+              "end_offset": "55.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1266,
+              "end_index": 1271,
+              "text": "khăn",
+              "start_offset": "55.200s",
+              "end_offset": "55.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1272,
+              "end_index": 1275,
+              "text": "len",
+              "start_offset": "55.400s",
+              "end_offset": "55.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1276,
+              "end_index": 1280,
+              "text": "màu",
+              "start_offset": "55.600s",
+              "end_offset": "55.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1281,
+              "end_index": 1284,
+              "text": "cam",
+              "start_offset": "55.800s",
+              "end_offset": "56s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1285,
+              "end_index": 1289,
+              "text": "dài",
+              "start_offset": "56s",
+              "end_offset": "56.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1290,
+              "end_index": 1293,
+              "text": "và",
+              "start_offset": "56.600s",
+              "end_offset": "56.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1294,
+              "end_index": 1298,
+              "text": "đeo",
+              "start_offset": "56.700s",
+              "end_offset": "56.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1299,
+              "end_index": 1303,
+              "text": "máy",
+              "start_offset": "56.900s",
+              "end_offset": "57.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1304,
+              "end_index": 1309,
+              "text": "ảnh",
+              "start_offset": "57.100s",
+              "end_offset": "57.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1310,
+              "end_index": 1314,
+              "text": "phim",
+              "start_offset": "57.200s",
+              "end_offset": "57.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1315,
+              "end_index": 1323,
+              "text": "trước",
+              "start_offset": "57.400s",
+              "end_offset": "57.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1324,
+              "end_index": 1331,
+              "text": "ngực.",
+              "start_offset": "57.600s",
+              "end_offset": "57.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1332,
+              "end_index": 1336,
+              "text": "Bên",
+              "start_offset": "58.500s",
+              "end_offset": "58.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1337,
+              "end_index": 1343,
+              "text": "cạnh",
+              "start_offset": "58.600s",
+              "end_offset": "59s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1344,
+              "end_index": 1347,
+              "text": "ghi",
+              "start_offset": "59s",
+              "end_offset": "59.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1348,
+              "end_index": 1353,
+              "text": "mấy",
+              "start_offset": "59.100s",
+              "end_offset": "59.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1354,
+              "end_index": 1359,
+              "text": "chữ",
+              "start_offset": "59.300s",
+              "end_offset": "59.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1360,
+              "end_index": 1366,
+              "text": "nắng",
+              "start_offset": "59.400s",
+              "end_offset": "59.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1367,
+              "end_index": 1372,
+              "text": "nót,",
+              "start_offset": "59.600s",
+              "end_offset": "59.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1373,
+              "end_index": 1379,
+              "text": "Đợi",
+              "start_offset": "60.400s",
+              "end_offset": "60.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1380,
+              "end_index": 1385,
+              "text": "trả",
+              "start_offset": "60.700s",
+              "end_offset": "60.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1386,
+              "end_index": 1392,
+              "text": "tiền",
+              "start_offset": "60.800s",
+              "end_offset": "61s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1393,
+              "end_index": 1399,
+              "text": "thừa",
+              "start_offset": "61s",
+              "end_offset": "61.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1400,
+              "end_index": 1403,
+              "text": "cho",
+              "start_offset": "61.400s",
+              "end_offset": "61.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1404,
+              "end_index": 1407,
+              "text": "anh",
+              "start_offset": "61.600s",
+              "end_offset": "61.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1408,
+              "end_index": 1412,
+              "text": "lữ",
+              "start_offset": "61.700s",
+              "end_offset": "61.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1413,
+              "end_index": 1418,
+              "text": "hành",
+              "start_offset": "61.800s",
+              "end_offset": "62s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1419,
+              "end_index": 1424,
+              "text": "quên",
+              "start_offset": "62s",
+              "end_offset": "62.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1425,
+              "end_index": 1429,
+              "text": "ví.",
+              "start_offset": "62.200s",
+              "end_offset": "62.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1430,
+              "end_index": 1434,
+              "text": "Tôi",
+              "start_offset": "63.300s",
+              "end_offset": "63.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1435,
+              "end_index": 1442,
+              "text": "đứng",
+              "start_offset": "63.400s",
+              "end_offset": "63.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1443,
+              "end_index": 1449,
+              "text": "sững",
+              "start_offset": "63.600s",
+              "end_offset": "63.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1450,
+              "end_index": 1456,
+              "text": "lại,",
+              "start_offset": "63.800s",
+              "end_offset": "64.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1457,
+              "end_index": 1460,
+              "text": "vô",
+              "start_offset": "64.400s",
+              "end_offset": "64.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1461,
+              "end_index": 1467,
+              "text": "thức",
+              "start_offset": "64.500s",
+              "end_offset": "64.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1468,
+              "end_index": 1474,
+              "text": "chạm",
+              "start_offset": "64.800s",
+              "end_offset": "65.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1475,
+              "end_index": 1478,
+              "text": "tay",
+              "start_offset": "65.100s",
+              "end_offset": "65.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1479,
+              "end_index": 1483,
+              "text": "lên",
+              "start_offset": "65.200s",
+              "end_offset": "65.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1484,
+              "end_index": 1491,
+              "text": "chiếc",
+              "start_offset": "65.400s",
+              "end_offset": "65.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1492,
+              "end_index": 1497,
+              "text": "khăn",
+              "start_offset": "65.500s",
+              "end_offset": "65.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1498,
+              "end_index": 1501,
+              "text": "cam",
+              "start_offset": "65.700s",
+              "end_offset": "66s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1502,
+              "end_index": 1507,
+              "text": "trên",
+              "start_offset": "66s",
+              "end_offset": "66.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1508,
+              "end_index": 1512,
+              "text": "cổ",
+              "start_offset": "66.100s",
+              "end_offset": "66.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1513,
+              "end_index": 1519,
+              "text": "mình.",
+              "start_offset": "66.300s",
+              "end_offset": "66.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1520,
+              "end_index": 1524,
+              "text": "Tôi",
+              "start_offset": "67.200s",
+              "end_offset": "67.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1525,
+              "end_index": 1531,
+              "text": "chắc",
+              "start_offset": "67.300s",
+              "end_offset": "67.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1532,
+              "end_index": 1538,
+              "text": "chắn",
+              "start_offset": "67.600s",
+              "end_offset": "67.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1539,
+              "end_index": 1544,
+              "text": "đây",
+              "start_offset": "67.800s",
+              "end_offset": "68s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1545,
+              "end_index": 1548,
+              "text": "là",
+              "start_offset": "68s",
+              "end_offset": "68.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1549,
+              "end_index": 1554,
+              "text": "lần",
+              "start_offset": "68.100s",
+              "end_offset": "68.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1555,
+              "end_index": 1561,
+              "text": "đầu",
+              "start_offset": "68.200s",
+              "end_offset": "68.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1562,
+              "end_index": 1567,
+              "text": "tiên",
+              "start_offset": "68.400s",
+              "end_offset": "68.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1568,
+              "end_index": 1573,
+              "text": "mình",
+              "start_offset": "68.700s",
+              "end_offset": "68.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1574,
+              "end_index": 1579,
+              "text": "tới",
+              "start_offset": "68.900s",
+              "end_offset": "69s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1580,
+              "end_index": 1585,
+              "text": "thế",
+              "start_offset": "69s",
+              "end_offset": "69.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1586,
+              "end_index": 1592,
+              "text": "giới",
+              "start_offset": "69.100s",
+              "end_offset": "69.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1593,
+              "end_index": 1598,
+              "text": "này.",
+              "start_offset": "69.300s",
+              "end_offset": "69.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1599,
+              "end_index": 1604,
+              "text": "Trong",
+              "start_offset": "70.100s",
+              "end_offset": "70.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1605,
+              "end_index": 1611,
+              "text": "cuốn",
+              "start_offset": "70.200s",
+              "end_offset": "70.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1612,
+              "end_index": 1616,
+              "text": "sổ",
+              "start_offset": "70.400s",
+              "end_offset": "70.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1617,
+              "end_index": 1619,
+              "text": "da",
+              "start_offset": "70.500s",
+              "end_offset": "70.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1620,
+              "end_index": 1623,
+              "text": "cũ",
+              "start_offset": "70.700s",
+              "end_offset": "71s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1624,
+              "end_index": 1629,
+              "text": "cũng",
+              "start_offset": "71s",
+              "end_offset": "71.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1630,
+              "end_index": 1635,
+              "text": "chưa",
+              "start_offset": "71.200s",
+              "end_offset": "71.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1636,
+              "end_index": 1642,
+              "text": "từng",
+              "start_offset": "71.400s",
+              "end_offset": "71.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1643,
+              "end_index": 1646,
+              "text": "có",
+              "start_offset": "71.600s",
+              "end_offset": "71.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1647,
+              "end_index": 1652,
+              "text": "trang",
+              "start_offset": "71.700s",
+              "end_offset": "71.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1653,
+              "end_index": 1657,
+              "text": "nào",
+              "start_offset": "71.900s",
+              "end_offset": "72.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1658,
+              "end_index": 1661,
+              "text": "ghi",
+              "start_offset": "72.400s",
+              "end_offset": "72.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1662,
+              "end_index": 1666,
+              "text": "về",
+              "start_offset": "72.500s",
+              "end_offset": "72.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1667,
+              "end_index": 1674,
+              "text": "quảng",
+              "start_offset": "72.600s",
+              "end_offset": "72.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1675,
+              "end_index": 1684,
+              "text": "trường",
+              "start_offset": "72.800s",
+              "end_offset": "73s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1685,
+              "end_index": 1689,
+              "text": "mùa",
+              "start_offset": "73s",
+              "end_offset": "73.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1690,
+              "end_index": 1693,
+              "text": "thu",
+              "start_offset": "73.100s",
+              "end_offset": "73.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1694,
+              "end_index": 1697,
+              "text": "ở",
+              "start_offset": "73.300s",
+              "end_offset": "73.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1698,
+              "end_index": 1704,
+              "text": "đây.",
+              "start_offset": "73.400s",
+              "end_offset": "73.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1705,
+              "end_index": 1710,
+              "text": "Thế",
+              "start_offset": "74.400s",
+              "end_offset": "74.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1711,
+              "end_index": 1714,
+              "text": "mà",
+              "start_offset": "74.500s",
+              "end_offset": "74.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1715,
+              "end_index": 1718,
+              "text": "khi",
+              "start_offset": "74.900s",
+              "end_offset": "75.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1719,
+              "end_index": 1723,
+              "text": "tôi",
+              "start_offset": "75.100s",
+              "end_offset": "75.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1724,
+              "end_index": 1731,
+              "text": "bước",
+              "start_offset": "75.200s",
+              "end_offset": "75.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1732,
+              "end_index": 1737,
+              "text": "lại",
+              "start_offset": "75.400s",
+              "end_offset": "75.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1738,
+              "end_index": 1743,
+              "text": "gần",
+              "start_offset": "75.600s",
+              "end_offset": "75.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1744,
+              "end_index": 1749,
+              "text": "hơn,",
+              "start_offset": "75.800s",
+              "end_offset": "76.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1750,
+              "end_index": 1755,
+              "text": "mắt",
+              "start_offset": "76.400s",
+              "end_offset": "76.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1756,
+              "end_index": 1761,
+              "text": "cậu",
+              "start_offset": "76.500s",
+              "end_offset": "76.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1762,
+              "end_index": 1765,
+              "text": "bé",
+              "start_offset": "76.600s",
+              "end_offset": "76.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1766,
+              "end_index": 1771,
+              "text": "lập",
+              "start_offset": "76.800s",
+              "end_offset": "77s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1772,
+              "end_index": 1777,
+              "text": "tức",
+              "start_offset": "77s",
+              "end_offset": "77.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1778,
+              "end_index": 1783,
+              "text": "sáng",
+              "start_offset": "77.200s",
+              "end_offset": "77.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1784,
+              "end_index": 1791,
+              "text": "bừng.",
+              "start_offset": "77.400s",
+              "end_offset": "77.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1792,
+              "end_index": 1797,
+              "text": "Cậu",
+              "start_offset": "78.200s",
+              "end_offset": "78.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1798,
+              "end_index": 1804,
+              "text": "chạy",
+              "start_offset": "78.300s",
+              "end_offset": "78.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1805,
+              "end_index": 1810,
+              "text": "vòng",
+              "start_offset": "78.500s",
+              "end_offset": "78.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1811,
+              "end_index": 1814,
+              "text": "qua",
+              "start_offset": "78.700s",
+              "end_offset": "78.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1815,
+              "end_index": 1821,
+              "text": "quầy",
+              "start_offset": "78.900s",
+              "end_offset": "79s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1822,
+              "end_index": 1827,
+              "text": "gỗ,",
+              "start_offset": "79s",
+              "end_offset": "79.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1828,
+              "end_index": 1834,
+              "text": "rạng",
+              "start_offset": "79.600s",
+              "end_offset": "79.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1835,
+              "end_index": 1839,
+              "text": "rỡ",
+              "start_offset": "79.900s",
+              "end_offset": "80.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1840,
+              "end_index": 1846,
+              "text": "đặt",
+              "start_offset": "80.200s",
+              "end_offset": "80.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1847,
+              "end_index": 1851,
+              "text": "vào",
+              "start_offset": "80.300s",
+              "end_offset": "80.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1852,
+              "end_index": 1855,
+              "text": "tay",
+              "start_offset": "80.400s",
+              "end_offset": "80.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1856,
+              "end_index": 1860,
+              "text": "tôi",
+              "start_offset": "80.600s",
+              "end_offset": "80.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1861,
+              "end_index": 1864,
+              "text": "hai",
+              "start_offset": "80.900s",
+              "end_offset": "81.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1865,
+              "end_index": 1872,
+              "text": "đồng",
+              "start_offset": "81.100s",
+              "end_offset": "81.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1873,
+              "end_index": 1875,
+              "text": "xu",
+              "start_offset": "81.300s",
+              "end_offset": "81.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1876,
+              "end_index": 1880,
+              "text": "ấm",
+              "start_offset": "81.500s",
+              "end_offset": "81.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1881,
+              "end_index": 1886,
+              "text": "nóng",
+              "start_offset": "81.600s",
+              "end_offset": "82s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1887,
+              "end_index": 1892,
+              "text": "cùng",
+              "start_offset": "82.100s",
+              "end_offset": "82.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1893,
+              "end_index": 1898,
+              "text": "bông",
+              "start_offset": "82.300s",
+              "end_offset": "82.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1899,
+              "end_index": 1907,
+              "text": "hướng",
+              "start_offset": "82.400s",
+              "end_offset": "82.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1908,
+              "end_index": 1915,
+              "text": "dương",
+              "start_offset": "82.600s",
+              "end_offset": "83s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1916,
+              "end_index": 1921,
+              "text": "rực",
+              "start_offset": "83s",
+              "end_offset": "83.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1922,
+              "end_index": 1928,
+              "text": "vàng.",
+              "start_offset": "83.200s",
+              "end_offset": "83.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1929,
+              "end_index": 1936,
+              "text": "Nhiều",
+              "start_offset": "83.800s",
+              "end_offset": "84.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1937,
+              "end_index": 1941,
+              "text": "năm",
+              "start_offset": "84.200s",
+              "end_offset": "84.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1942,
+              "end_index": 1950,
+              "text": "trước",
+              "start_offset": "84.400s",
+              "end_offset": "84.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1951,
+              "end_index": 1954,
+              "text": "có",
+              "start_offset": "84.800s",
+              "end_offset": "84.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1955,
+              "end_index": 1960,
+              "text": "một",
+              "start_offset": "84.900s",
+              "end_offset": "85.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1961,
+              "end_index": 1969,
+              "text": "người",
+              "start_offset": "85.100s",
+              "end_offset": "85.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1970,
+              "end_index": 1974,
+              "text": "lữ",
+              "start_offset": "85.300s",
+              "end_offset": "85.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1975,
+              "end_index": 1980,
+              "text": "hành",
+              "start_offset": "85.400s",
+              "end_offset": "85.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1981,
+              "end_index": 1986,
+              "text": "mặc",
+              "start_offset": "85.800s",
+              "end_offset": "86s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1987,
+              "end_index": 1990,
+              "text": "áo",
+              "start_offset": "86s",
+              "end_offset": "86.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1991,
+              "end_index": 1998,
+              "text": "choàng",
+              "start_offset": "86.100s",
+              "end_offset": "86.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 1999,
+              "end_index": 2005,
+              "text": "tối,",
+              "start_offset": "86.400s",
+              "end_offset": "86.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2006,
+              "end_index": 2012,
+              "text": "quàng",
+              "start_offset": "86.800s",
+              "end_offset": "87s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2013,
+              "end_index": 2018,
+              "text": "khăn",
+              "start_offset": "87s",
+              "end_offset": "87.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2019,
+              "end_index": 2022,
+              "text": "cam",
+              "start_offset": "87.200s",
+              "end_offset": "87.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2023,
+              "end_index": 2030,
+              "text": "giống",
+              "start_offset": "87.600s",
+              "end_offset": "87.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2031,
+              "end_index": 2036,
+              "text": "hệt",
+              "start_offset": "87.800s",
+              "end_offset": "88.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2037,
+              "end_index": 2042,
+              "text": "tôi,",
+              "start_offset": "88.100s",
+              "end_offset": "88.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2043,
+              "end_index": 2049,
+              "text": "từng",
+              "start_offset": "88.600s",
+              "end_offset": "88.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2050,
+              "end_index": 2054,
+              "text": "ghé",
+              "start_offset": "88.800s",
+              "end_offset": "88.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2055,
+              "end_index": 2058,
+              "text": "mua",
+              "start_offset": "88.900s",
+              "end_offset": "89.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2059,
+              "end_index": 2062,
+              "text": "hoa",
+              "start_offset": "89.100s",
+              "end_offset": "89.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2063,
+              "end_index": 2068,
+              "text": "rồi",
+              "start_offset": "89.600s",
+              "end_offset": "89.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2069,
+              "end_index": 2074,
+              "text": "vội",
+              "start_offset": "89.700s",
+              "end_offset": "90s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2075,
+              "end_index": 2078,
+              "text": "đi",
+              "start_offset": "90s",
+              "end_offset": "90.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2079,
+              "end_index": 2084,
+              "text": "mất",
+              "start_offset": "90.100s",
+              "end_offset": "90.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2085,
+              "end_index": 2088,
+              "text": "mà",
+              "start_offset": "90.300s",
+              "end_offset": "90.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2089,
+              "end_index": 2094,
+              "text": "quên",
+              "start_offset": "90.500s",
+              "end_offset": "90.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2095,
+              "end_index": 2101,
+              "text": "nhận",
+              "start_offset": "90.700s",
+              "end_offset": "90.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2102,
+              "end_index": 2108,
+              "text": "tiền",
+              "start_offset": "90.900s",
+              "end_offset": "91s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2109,
+              "end_index": 2116,
+              "text": "thừa.",
+              "start_offset": "91s",
+              "end_offset": "91.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2117,
+              "end_index": 2122,
+              "text": "Cậu",
+              "start_offset": "91.700s",
+              "end_offset": "91.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2123,
+              "end_index": 2126,
+              "text": "bé",
+              "start_offset": "91.800s",
+              "end_offset": "92s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2127,
+              "end_index": 2131,
+              "text": "đã",
+              "start_offset": "92s",
+              "end_offset": "92.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2132,
+              "end_index": 2137,
+              "text": "giữ",
+              "start_offset": "92.100s",
+              "end_offset": "92.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2138,
+              "end_index": 2141,
+              "text": "hai",
+              "start_offset": "92.300s",
+              "end_offset": "92.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2142,
+              "end_index": 2149,
+              "text": "đồng",
+              "start_offset": "92.500s",
+              "end_offset": "92.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2150,
+              "end_index": 2152,
+              "text": "xu",
+              "start_offset": "92.700s",
+              "end_offset": "92.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2153,
+              "end_index": 2157,
+              "text": "ấy",
+              "start_offset": "92.900s",
+              "end_offset": "93s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2158,
+              "end_index": 2164,
+              "text": "suốt",
+              "start_offset": "93s",
+              "end_offset": "93.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2165,
+              "end_index": 2172,
+              "text": "nhiều",
+              "start_offset": "93.300s",
+              "end_offset": "93.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2173,
+              "end_index": 2177,
+              "text": "mùa",
+              "start_offset": "93.500s",
+              "end_offset": "93.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2178,
+              "end_index": 2182,
+              "text": "thu,",
+              "start_offset": "93.600s",
+              "end_offset": "94.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2183,
+              "end_index": 2189,
+              "text": "nhất",
+              "start_offset": "94.100s",
+              "end_offset": "94.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2190,
+              "end_index": 2197,
+              "text": "quyết",
+              "start_offset": "94.300s",
+              "end_offset": "94.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2198,
+              "end_index": 2204,
+              "text": "đợi",
+              "start_offset": "94.500s",
+              "end_offset": "94.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2205,
+              "end_index": 2210,
+              "text": "tới",
+              "start_offset": "94.700s",
+              "end_offset": "94.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2211,
+              "end_index": 2212,
+              "text": "5",
+              "start_offset": "94.800s",
+              "end_offset": "95s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2213,
+              "end_index": 2218,
+              "text": "phút",
+              "start_offset": "95s",
+              "end_offset": "95.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2219,
+              "end_index": 2225,
+              "text": "cuối",
+              "start_offset": "95.200s",
+              "end_offset": "95.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2226,
+              "end_index": 2231,
+              "text": "để",
+              "start_offset": "95.700s",
+              "end_offset": "95.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2232,
+              "end_index": 2237,
+              "text": "trả",
+              "start_offset": "95.800s",
+              "end_offset": "96s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2238,
+              "end_index": 2243,
+              "text": "lại",
+              "start_offset": "96s",
+              "end_offset": "96.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2244,
+              "end_index": 2247,
+              "text": "cho",
+              "start_offset": "96.300s",
+              "end_offset": "96.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2248,
+              "end_index": 2254,
+              "text": "trọn",
+              "start_offset": "96.500s",
+              "end_offset": "96.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2255,
+              "end_index": 2260,
+              "text": "lời",
+              "start_offset": "96.800s",
+              "end_offset": "97s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2261,
+              "end_index": 2267,
+              "text": "hứa.",
+              "start_offset": "97s",
+              "end_offset": "97.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2268,
+              "end_index": 2273,
+              "text": "Bầu",
+              "start_offset": "97.900s",
+              "end_offset": "98s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2274,
+              "end_index": 2280,
+              "text": "trời",
+              "start_offset": "98s",
+              "end_offset": "98.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2281,
+              "end_index": 2285,
+              "text": "xanh",
+              "start_offset": "98.200s",
+              "end_offset": "98.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2286,
+              "end_index": 2291,
+              "text": "phía",
+              "start_offset": "98.400s",
+              "end_offset": "98.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2292,
+              "end_index": 2297,
+              "text": "trên",
+              "start_offset": "98.500s",
+              "end_offset": "98.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2298,
+              "end_index": 2302,
+              "text": "vỡ",
+              "start_offset": "99s",
+              "end_offset": "99.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2303,
+              "end_index": 2309,
+              "text": "thành",
+              "start_offset": "99.300s",
+              "end_offset": "99.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2310,
+              "end_index": 2315,
+              "text": "ngàn",
+              "start_offset": "99.500s",
+              "end_offset": "99.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2316,
+              "end_index": 2321,
+              "text": "vạn",
+              "start_offset": "99.800s",
+              "end_offset": "100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2322,
+              "end_index": 2328,
+              "text": "mảnh",
+              "start_offset": "100s",
+              "end_offset": "100.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2329,
+              "end_index": 2335,
+              "text": "nắng",
+              "start_offset": "100.200s",
+              "end_offset": "100.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2336,
+              "end_index": 2341,
+              "text": "lấp",
+              "start_offset": "100.400s",
+              "end_offset": "100.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2342,
+              "end_index": 2348,
+              "text": "lánh.",
+              "start_offset": "100.500s",
+              "end_offset": "101s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2349,
+              "end_index": 2354,
+              "text": "Cậu",
+              "start_offset": "101s",
+              "end_offset": "101.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2355,
+              "end_index": 2358,
+              "text": "bé",
+              "start_offset": "101.200s",
+              "end_offset": "101.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2359,
+              "end_index": 2364,
+              "text": "vẫy",
+              "start_offset": "101.400s",
+              "end_offset": "101.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2365,
+              "end_index": 2368,
+              "text": "tay",
+              "start_offset": "101.600s",
+              "end_offset": "101.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2369,
+              "end_index": 2374,
+              "text": "chào",
+              "start_offset": "101.800s",
+              "end_offset": "102s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2375,
+              "end_index": 2379,
+              "text": "tôi",
+              "start_offset": "102s",
+              "end_offset": "102.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2380,
+              "end_index": 2386,
+              "text": "thật",
+              "start_offset": "102.200s",
+              "end_offset": "102.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2387,
+              "end_index": 2393,
+              "text": "tươi",
+              "start_offset": "102.400s",
+              "end_offset": "102.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2394,
+              "end_index": 2399,
+              "text": "rồi",
+              "start_offset": "102.800s",
+              "end_offset": "103s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2400,
+              "end_index": 2406,
+              "text": "chạy",
+              "start_offset": "103s",
+              "end_offset": "103.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2407,
+              "end_index": 2412,
+              "text": "vụt",
+              "start_offset": "103.200s",
+              "end_offset": "103.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2413,
+              "end_index": 2417,
+              "text": "về",
+              "start_offset": "103.500s",
+              "end_offset": "103.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2418,
+              "end_index": 2423,
+              "text": "ngôi",
+              "start_offset": "103.600s",
+              "end_offset": "103.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2424,
+              "end_index": 2428,
+              "text": "nhà",
+              "start_offset": "103.800s",
+              "end_offset": "103.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2429,
+              "end_index": 2435,
+              "text": "cuối",
+              "start_offset": "103.900s",
+              "end_offset": "104.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2436,
+              "end_index": 2442,
+              "text": "phố,",
+              "start_offset": "104.100s",
+              "end_offset": "104.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2443,
+              "end_index": 2447,
+              "text": "nơi",
+              "start_offset": "104.600s",
+              "end_offset": "104.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2448,
+              "end_index": 2452,
+              "text": "mẹ",
+              "start_offset": "104.700s",
+              "end_offset": "104.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2453,
+              "end_index": 2458,
+              "text": "cậu",
+              "start_offset": "104.900s",
+              "end_offset": "105.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2459,
+              "end_index": 2464,
+              "text": "đang",
+              "start_offset": "105.100s",
+              "end_offset": "105.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2465,
+              "end_index": 2472,
+              "text": "đợi.",
+              "start_offset": "105.200s",
+              "end_offset": "105.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2473,
+              "end_index": 2477,
+              "text": "Tôi",
+              "start_offset": "106.200s",
+              "end_offset": "106.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2478,
+              "end_index": 2482,
+              "text": "giơ",
+              "start_offset": "106.300s",
+              "end_offset": "106.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2483,
+              "end_index": 2487,
+              "text": "máy",
+              "start_offset": "106.400s",
+              "end_offset": "106.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2488,
+              "end_index": 2493,
+              "text": "ảnh",
+              "start_offset": "106.600s",
+              "end_offset": "106.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2494,
+              "end_index": 2499,
+              "text": "lên,",
+              "start_offset": "106.800s",
+              "end_offset": "107.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2500,
+              "end_index": 2505,
+              "text": "bấm",
+              "start_offset": "107.200s",
+              "end_offset": "107.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2506,
+              "end_index": 2511,
+              "text": "giữ",
+              "start_offset": "107.400s",
+              "end_offset": "107.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2512,
+              "end_index": 2517,
+              "text": "lại",
+              "start_offset": "107.600s",
+              "end_offset": "107.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2518,
+              "end_index": 2524,
+              "text": "đúng",
+              "start_offset": "107.700s",
+              "end_offset": "108s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2525,
+              "end_index": 2530,
+              "text": "một",
+              "start_offset": "108s",
+              "end_offset": "108.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2531,
+              "end_index": 2536,
+              "text": "tấm",
+              "start_offset": "108.100s",
+              "end_offset": "108.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2537,
+              "end_index": 2542,
+              "text": "phim,",
+              "start_offset": "108.200s",
+              "end_offset": "108.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2543,
+              "end_index": 2551,
+              "text": "khoảnh",
+              "start_offset": "108.700s",
+              "end_offset": "108.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2552,
+              "end_index": 2558,
+              "text": "khắc",
+              "start_offset": "108.900s",
+              "end_offset": "109.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2559,
+              "end_index": 2564,
+              "text": "sạp",
+              "start_offset": "109.100s",
+              "end_offset": "109.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2565,
+              "end_index": 2568,
+              "text": "hoa",
+              "start_offset": "109.300s",
+              "end_offset": "109.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2569,
+              "end_index": 2574,
+              "text": "rực",
+              "start_offset": "109.500s",
+              "end_offset": "109.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2575,
+              "end_index": 2581,
+              "text": "nắng",
+              "start_offset": "109.700s",
+              "end_offset": "110.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2582,
+              "end_index": 2586,
+              "text": "bên",
+              "start_offset": "110.200s",
+              "end_offset": "110.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2587,
+              "end_index": 2592,
+              "text": "tấm",
+              "start_offset": "110.400s",
+              "end_offset": "110.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2593,
+              "end_index": 2599,
+              "text": "bảng",
+              "start_offset": "110.500s",
+              "end_offset": "110.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2600,
+              "end_index": 2606,
+              "text": "phấn",
+              "start_offset": "110.700s",
+              "end_offset": "111.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2607,
+              "end_index": 2615,
+              "text": "trước",
+              "start_offset": "111.300s",
+              "end_offset": "111.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2616,
+              "end_index": 2619,
+              "text": "khi",
+              "start_offset": "111.500s",
+              "end_offset": "111.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2620,
+              "end_index": 2627,
+              "text": "quảng",
+              "start_offset": "111.700s",
+              "end_offset": "112s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2628,
+              "end_index": 2637,
+              "text": "trường",
+              "start_offset": "112s",
+              "end_offset": "112.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2638,
+              "end_index": 2642,
+              "text": "quá",
+              "start_offset": "112.300s",
+              "end_offset": "112.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2643,
+              "end_index": 2648,
+              "text": "bụi",
+              "start_offset": "112.500s",
+              "end_offset": "112.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2649,
+              "end_index": 2652,
+              "text": "lá",
+              "start_offset": "112.700s",
+              "end_offset": "112.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2653,
+              "end_index": 2658,
+              "text": "vàng",
+              "start_offset": "112.800s",
+              "end_offset": "113.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2659,
+              "end_index": 2662,
+              "text": "tan",
+              "start_offset": "113.200s",
+              "end_offset": "113.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2663,
+              "end_index": 2670,
+              "text": "biến.",
+              "start_offset": "113.400s",
+              "end_offset": "113.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2671,
+              "end_index": 2675,
+              "text": "Tôi",
+              "start_offset": "114.200s",
+              "end_offset": "114.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2676,
+              "end_index": 2681,
+              "text": "kẹp",
+              "start_offset": "114.300s",
+              "end_offset": "114.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2682,
+              "end_index": 2687,
+              "text": "tấm",
+              "start_offset": "114.500s",
+              "end_offset": "114.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2688,
+              "end_index": 2693,
+              "text": "ảnh",
+              "start_offset": "114.700s",
+              "end_offset": "114.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2694,
+              "end_index": 2699,
+              "text": "cùng",
+              "start_offset": "114.900s",
+              "end_offset": "115.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2700,
+              "end_index": 2705,
+              "text": "cánh",
+              "start_offset": "115.300s",
+              "end_offset": "115.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2706,
+              "end_index": 2709,
+              "text": "hoa",
+              "start_offset": "115.500s",
+              "end_offset": "115.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2710,
+              "end_index": 2718,
+              "text": "hướng",
+              "start_offset": "115.700s",
+              "end_offset": "115.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2719,
+              "end_index": 2726,
+              "text": "dương",
+              "start_offset": "115.800s",
+              "end_offset": "116.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2727,
+              "end_index": 2731,
+              "text": "vào",
+              "start_offset": "116.100s",
+              "end_offset": "116.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2732,
+              "end_index": 2738,
+              "text": "cuốn",
+              "start_offset": "116.200s",
+              "end_offset": "116.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2739,
+              "end_index": 2743,
+              "text": "sổ",
+              "start_offset": "116.400s",
+              "end_offset": "116.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2744,
+              "end_index": 2748,
+              "text": "cũ,",
+              "start_offset": "116.500s",
+              "end_offset": "117.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2749,
+              "end_index": 2755,
+              "text": "nhưng",
+              "start_offset": "117.200s",
+              "end_offset": "117.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2756,
+              "end_index": 2761,
+              "text": "lần",
+              "start_offset": "117.700s",
+              "end_offset": "117.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2762,
+              "end_index": 2766,
+              "text": "này",
+              "start_offset": "117.900s",
+              "end_offset": "118.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2767,
+              "end_index": 2770,
+              "text": "tay",
+              "start_offset": "118.300s",
+              "end_offset": "118.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2771,
+              "end_index": 2775,
+              "text": "tôi",
+              "start_offset": "118.500s",
+              "end_offset": "118.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2776,
+              "end_index": 2780,
+              "text": "hơi",
+              "start_offset": "118.600s",
+              "end_offset": "118.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2781,
+              "end_index": 2787,
+              "text": "dừng",
+              "start_offset": "118.700s",
+              "end_offset": "118.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2788,
+              "end_index": 2794,
+              "text": "lại.",
+              "start_offset": "118.900s",
+              "end_offset": "119.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2795,
+              "end_index": 2800,
+              "text": "Nếu",
+              "start_offset": "119.600s",
+              "end_offset": "119.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2801,
+              "end_index": 2806,
+              "text": "đây",
+              "start_offset": "119.700s",
+              "end_offset": "119.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2807,
+              "end_index": 2810,
+              "text": "là",
+              "start_offset": "119.900s",
+              "end_offset": "120s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2811,
+              "end_index": 2816,
+              "text": "lần",
+              "start_offset": "120s",
+              "end_offset": "120.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2817,
+              "end_index": 2823,
+              "text": "đầu",
+              "start_offset": "120.200s",
+              "end_offset": "120.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2824,
+              "end_index": 2828,
+              "text": "tôi",
+              "start_offset": "120.400s",
+              "end_offset": "120.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2829,
+              "end_index": 2836,
+              "text": "đến,",
+              "start_offset": "120.500s",
+              "end_offset": "121s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2837,
+              "end_index": 2845,
+              "text": "người",
+              "start_offset": "121s",
+              "end_offset": "121.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2846,
+              "end_index": 2850,
+              "text": "lữ",
+              "start_offset": "121.200s",
+              "end_offset": "121.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2851,
+              "end_index": 2856,
+              "text": "hành",
+              "start_offset": "121.300s",
+              "end_offset": "121.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2857,
+              "end_index": 2862,
+              "text": "khăn",
+              "start_offset": "121.400s",
+              "end_offset": "121.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2863,
+              "end_index": 2866,
+              "text": "cam",
+              "start_offset": "121.600s",
+              "end_offset": "121.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2867,
+              "end_index": 2871,
+              "text": "năm",
+              "start_offset": "121.800s",
+              "end_offset": "122s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2872,
+              "end_index": 2876,
+              "text": "ấy",
+              "start_offset": "122s",
+              "end_offset": "122.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2877,
+              "end_index": 2882,
+              "text": "rốt",
+              "start_offset": "122.300s",
+              "end_offset": "122.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2883,
+              "end_index": 2889,
+              "text": "cuộc",
+              "start_offset": "122.500s",
+              "end_offset": "122.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2890,
+              "end_index": 2893,
+              "text": "là",
+              "start_offset": "122.700s",
+              "end_offset": "122.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2894,
+              "end_index": 2897,
+              "text": "ai?",
+              "start_offset": "122.900s",
+              "end_offset": "123.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2898,
+              "end_index": 2901,
+              "text": "Có",
+              "start_offset": "124.200s",
+              "end_offset": "124.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2902,
+              "end_index": 2909,
+              "text": "những",
+              "start_offset": "124.300s",
+              "end_offset": "124.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2910,
+              "end_index": 2915,
+              "text": "lời",
+              "start_offset": "124.400s",
+              "end_offset": "124.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2916,
+              "end_index": 2921,
+              "text": "hứa",
+              "start_offset": "124.600s",
+              "end_offset": "124.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2922,
+              "end_index": 2927,
+              "text": "nhỏ",
+              "start_offset": "124.900s",
+              "end_offset": "125.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2928,
+              "end_index": 2931,
+              "text": "bé",
+              "start_offset": "125.200s",
+              "end_offset": "125.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2932,
+              "end_index": 2938,
+              "text": "đến",
+              "start_offset": "125.300s",
+              "end_offset": "125.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2939,
+              "end_index": 2944,
+              "text": "mức",
+              "start_offset": "125.500s",
+              "end_offset": "125.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2945,
+              "end_index": 2953,
+              "text": "người",
+              "start_offset": "125.700s",
+              "end_offset": "125.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2954,
+              "end_index": 2959,
+              "text": "lớn",
+              "start_offset": "125.800s",
+              "end_offset": "126s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2960,
+              "end_index": 2964,
+              "text": "đã",
+              "start_offset": "126s",
+              "end_offset": "126.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2965,
+              "end_index": 2971,
+              "text": "quên,",
+              "start_offset": "126.100s",
+              "end_offset": "126.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2972,
+              "end_index": 2978,
+              "text": "nhưng",
+              "start_offset": "126.800s",
+              "end_offset": "127s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2979,
+              "end_index": 2984,
+              "text": "với",
+              "start_offset": "127s",
+              "end_offset": "127.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2985,
+              "end_index": 2987,
+              "text": "ai",
+              "start_offset": "127.100s",
+              "end_offset": "127.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2988,
+              "end_index": 2992,
+              "text": "đó",
+              "start_offset": "127.200s",
+              "end_offset": "127.700s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2993,
+              "end_index": 2998,
+              "text": "lại",
+              "start_offset": "127.700s",
+              "end_offset": "127.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 2999,
+              "end_index": 3004,
+              "text": "đủ",
+              "start_offset": "127.800s",
+              "end_offset": "128s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3005,
+              "end_index": 3010,
+              "text": "để",
+              "start_offset": "128s",
+              "end_offset": "128.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3011,
+              "end_index": 3016,
+              "text": "giữ",
+              "start_offset": "128.100s",
+              "end_offset": "128.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3017,
+              "end_index": 3023,
+              "text": "trọn",
+              "start_offset": "128.300s",
+              "end_offset": "128.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3024,
+              "end_index": 3030,
+              "text": "niềm",
+              "start_offset": "128.600s",
+              "end_offset": "128.800s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3031,
+              "end_index": 3034,
+              "text": "tin",
+              "start_offset": "128.800s",
+              "end_offset": "129.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3035,
+              "end_index": 3040,
+              "text": "tới",
+              "start_offset": "129.100s",
+              "end_offset": "129.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3041,
+              "end_index": 3046,
+              "text": "giây",
+              "start_offset": "129.200s",
+              "end_offset": "129.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3047,
+              "end_index": 3053,
+              "text": "cuối",
+              "start_offset": "129.400s",
+              "end_offset": "129.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3054,
+              "end_index": 3060,
+              "text": "cùng.",
+              "start_offset": "129.600s",
+              "end_offset": "129.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3061,
+              "end_index": 3065,
+              "text": "Còn",
+              "start_offset": "130.300s",
+              "end_offset": "130.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3066,
+              "end_index": 3070,
+              "text": "tôi",
+              "start_offset": "130.400s",
+              "end_offset": "131s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3071,
+              "end_index": 3076,
+              "text": "khép",
+              "start_offset": "131s",
+              "end_offset": "131.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3077,
+              "end_index": 3081,
+              "text": "sổ",
+              "start_offset": "131.200s",
+              "end_offset": "131.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3082,
+              "end_index": 3088,
+              "text": "lại,",
+              "start_offset": "131.400s",
+              "end_offset": "131.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3089,
+              "end_index": 3096,
+              "text": "bước",
+              "start_offset": "132s",
+              "end_offset": "132.100s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3097,
+              "end_index": 3103,
+              "text": "tiếp",
+              "start_offset": "132.100s",
+              "end_offset": "132.300s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3104,
+              "end_index": 3108,
+              "text": "sang",
+              "start_offset": "132.300s",
+              "end_offset": "132.500s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3109,
+              "end_index": 3114,
+              "text": "thế",
+              "start_offset": "132.500s",
+              "end_offset": "132.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3115,
+              "end_index": 3121,
+              "text": "giới",
+              "start_offset": "132.600s",
+              "end_offset": "132.900s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3122,
+              "end_index": 3127,
+              "text": "sắp",
+              "start_offset": "132.900s",
+              "end_offset": "133.200s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3128,
+              "end_index": 3133,
+              "text": "tắt",
+              "start_offset": "133.200s",
+              "end_offset": "133.400s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3134,
+              "end_index": 3140,
+              "text": "tiếp",
+              "start_offset": "133.400s",
+              "end_offset": "133.600s",
+              "type": "word_info"
+            },
+            {
+              "start_index": 3141,
+              "end_index": 3146,
+              "text": "theo.",
+              "start_offset": "133.600s",
+              "end_offset": "133.700s",
+              "type": "word_info"
+            }
+          ],
+          "type": "text"
+        }
+      ],
+      "type": "model_output"
+    }
+  ],
+  "object": "interaction",
+  "model": "gemini-3.5-transcribe"
+}
