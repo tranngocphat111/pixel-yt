@@ -1,0 +1,25 @@
+[hook_rule] Ở vùng đất này, mỗi ngày bạn chỉ được bước đúng một trăm bước chân xuống đất!
+[price_stone] Trên cổ chân ai cũng gắn một vòng đếm bước sáng rực: hễ bàn chân chạm đất tới bước thứ một trăm, hai chân lập tức hóa đá cứng ngắc không nhúc nhích nổi cho tới tận sáng mai!
+[world_commute] Vì thế ra đường ở đây hiếm ai dám đi bộ lắm — người thì trượt ván, người thì đi xe đẩy, còn mấy bác vội việc thì đu thẳng cáp treo bay vù qua phố cho đỡ tốn bước.
+[bo_intro] Ở đây tôi là Bơ, chỉ mở một quầy sửa ván trượt nhỏ ngay đầu Chợ Ván Trượt, sáng nào cũng gặp đủ kiểu khách vừa đi vừa nín thở nhìn xuống chân.
+[soc_order] Sáng hôm đó, cậu nhóc giao hàng tên Sóc chạy tới quầy tôi nhờ mượn ván gấp: cậu vừa nhận đơn giao chiếc bánh sinh nhật ba tầng lên tận Đỉnh Đồi Tháp Chuông trước đúng mười hai giờ trưa!
+[soc_twelve] Ngặt nỗi, lúc sáng Sóc đã chạy lon ton giúp một bà cụ nhặt cả giỏ cam lăn ngoài phố — thành ra nhìn xuống cổ chân cậu, tôi giật mình: cậu đã dùng hết tám mươi tám bước, chỉ còn đúng mười hai bước chân cuối cùng cho cả quãng đường leo đồi!
+[vinh_taunt] Chưa kịp xuất phát thì gã giao hàng nhà giàu tên Vinh cùng hai đàn em cũng trượt ván máy lao tới khịa: vòng chân tụi nó mới tốn có mười lăm bước, còn cười khẩy thách Sóc giao kịp trước tụi nó!
+[race_start] Sóc không thèm cãi, ôm chặt hộp bánh nhảy phóc lên tấm ván trượt gỗ của tôi rồi đạp nhẹ đúng một cái — BÍP! Còn mười một bước — phóng vút lên Con Dốc Bậc Thang Đá Cổ!
+[vinh_sabotage] Tới giữa dốc đá, thấy Sóc trượt quá mượt sắp vượt lên, Vinh liền chơi bẩn: hắn ép sát rồi thò chân đạp một cú trời giáng làm chiếc ván trượt của Sóc gãy làm đôi!
+[board_crack] RẮC! Chiếc ván văng xuống vệ đường, Sóc phải nhảy vội xuống bậc đá để đỡ hộp bánh — BÍP! BÍP! BÍP! — mới giữ thăng bằng xong mà đồng hồ cổ chân đã nhảy thẳng lên chín mươi tư, chỉ còn sáu bước!
+[vinh_sprint] Nhóm Vinh cười ha hả bỏ luôn ván trượt, vung chân chạy rầm rầm vượt lên bậc thang vì tụi nó nghĩ mình còn dư hơn tám mươi bước, tha hồ chạy tới đỉnh!
+[soc_parkour] Đứng dưới chân dốc nhìn theo mà tôi thót tim! Vậy mà Sóc vẫn cực kỳ bình tĩnh: cậu không bước xuống đất mà trèo phóc lên thanh lan can gỗ, trượt vèo từ thùng hàng này sang bệ đá kia như một chú khỉ nhỏ!
+[bridge_wind] Tới Cây Cầu Treo Gió vắt ngang khe suối, gió thổi vù vù làm mặt cầu lắc lư dữ dội. Sóc cố bám dây thừng đu qua từng nhịp nhưng một cơn gió mạnh bất ngờ tạt ngang!
+[bridge_99] Để hộp bánh không bay xuống vực, Sóc buộc phải hạ chân xuống ván cầu lấy đà — BÍP! BÍP! BÍP! BÍP! BÍP! — con số nhảy vọt lên chín mươi chín! Đèn đỏ nhấp nháy điên cuồng: chỉ còn ĐÚNG MỘT BƯỚC CHÂN CUỐI CÙNG!
+[hill_clock] Qua khỏi cây cầu, Đỉnh Đồi Tháp Chuông đã hiện ra ngay trước mắt, kim đồng hồ lớn chỉ mười một giờ năm mươi tám — chỉ còn hai phút nữa là hết giờ, mà cổng bữa tiệc vẫn còn cách tận bốn mươi mét!
+[vinh_close] Đằng trước, Vinh và hai đàn em vừa thở hồng hộc vừa cười khoái chí vì chỉ còn cách cổng tiệc đúng năm mét nữa là thắng chắc!
+[vinh_stone] Nhưng vì leo dốc cầu thang quá gấp lại chạy hăng hết sức, tụi nó hoàn toàn quên nhìn xuống chân… KENG! Đúng bước thứ một trăm, từ đầu gối trở xuống của cả ba đứa lập tức hóa thành tảng đá xám cứng ngắc, chôn chân bất động ngay cách vạch đích đúng năm mét!
+[bo_watch] Tôi vừa đu cáp treo lên tới đầu đồi nhìn cảnh đó mà ngớ người: nhóm Vinh đã hóa đá hết rồi, nhưng Sóc đằng sau cũng chỉ còn đúng một bước chân — chỉ cần bước thêm hai bước nữa là cậu cũng hóa tượng luôn giữa đường!
+[soc_idea] Kim đồng hồ nhích sang mười một giờ năm mươi chín! Giữa lúc cả đám khách tiệc phía trước đang lo sốt vó, Sóc bất ngờ nhìn xuống đôi giày báo đỏ… rồi liếc sang hai bàn tay đang trống của mình và nhoẻn miệng cười!
+[handstand_flip] Cậu nhanh trí kẹp chặt quai hộp bánh lên mũi giày, chống thẳng hai bàn tay xuống mặt gạch rồi… bật phóc người lộn ngược lên trời trồng cây chuối!
+[handstand_walk] TÁCH! TÁCH! TÁCH! Sóc cứ thế sải HAI BÀN TAY đi phăm phăm băng băng trên mặt đường trong sự há hốc mồm của cả quảng trường! Bởi vì luật ở vùng đất này chỉ đếm bước chân chạm đất — chứ có cấm ai đi bằng tay đâu!
+[pass_statues] Sóc vừa đi bằng tay vừa giơ đôi chân giữ nguyên số chín mươi chín lướt vèo qua mặt Vinh và hai đàn em — cả ba đứa chỉ biết trợn tròn mắt nhìn theo chứ đôi chân hóa đá cứng ngắc đố nhúc nhích nổi một phân!
+[finish_bell] BOONG! Đúng giây cuối cùng trước khi chuông mười hai giờ đổ vang, Sóc lộn một vòng đáp gọn xuống ngay trước cổng tiệc, trao chiếc bánh sinh nhật ba tầng nguyên vẹn trong tiếng vỗ tay nổ tung của cả Đỉnh Đồi!
+[aftermath_laugh] Bước đáp xuống đó cũng vừa tròn bước thứ một trăm của Sóc, nên cậu chàng cứ đứng nguyên tại chỗ ăn bánh sinh nhật ngon lành cùng mọi người — còn phía sau, nhóm của Vinh đành đứng làm ba pho tượng giữa nắng tới tận sáng hôm sau!
+[outro_rule] Ở vùng đất này, bạn chỉ có đúng một trăm bước chân mỗi ngày — nhưng chỉ cần chịu động não, đôi khi không cần dùng tới chân bạn vẫn về đích trước tất cả!

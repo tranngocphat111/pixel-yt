@@ -1,18 +1,17 @@
-# Secrets & local browser profile
+# Secrets
 .env
-channel/scripts/.vids_chrome_profile/
 
 # Python cache
 __pycache__/
 *.pyc
 *.pyo
 
-# Heavy media (keyframes, video clips, final renders, audio)
-episodes/*/keyframes/
-episodes/*/clips/
-episodes/*/audio/
-episodes/*/qc_frames/
-episodes/*/qc_*.png
+# Roblock studio heavy artifacts & dependencies
+roblock/studio/node_modules/
+roblock/studio/out/
+roblock/voice_audition/
+roblock/scripts/*/raw_voice*.wav
+roblock/scripts/*/sfx_layer.wav
 *.mp4
 *.mov
 *.wav

@@ -1,60 +1,51 @@
-# Channel Identity & Production Rules (`d:\pixel-yt`)
+# Channel Identity & Production Rules — ROBLOCK 3D Studio (`d:\pixel-yt`)
 
-> **Status:** Đã khóa hoàn tất bản sắc kênh (`@s1` xong 100%: Chủ đề lớn, Nhân vật **Ren**, Ảnh Reference, Thời lượng `90–120s`, và Voice thuần Việt cố định **`vi-vn-training-6`** trên `Gemini 3.8 Flash TTS`, dự phòng **`vi-vn-csagent-1`**). Sẵn sàng sản xuất!
+> **Status:** Đã chuyển hoàn toàn sang hệ thống dựng phim hoạt hình 3D khối vuông **ROBLOCK (`Three.js` + `Remotion 4` + RTX 3050 GPU ANGLE — 0 đồng credit AI Video)** với nhân vật thương hiệu **Bơ (Nhóc Mũ Ếch Xanh)** và giọng đọc khóa cứng **`vi-vn-concierge-2`**.
 
-## 1. Bản Sắc Kênh (Channel Identity)
-- **Tên kênh YouTube:** **Ren Độc Hành** (`@RenDocHanh`)
-- **Tên Series chính:** **Trước Khi Thế Giới Tắt** *(The Last Chronicler)*
-- **Chủ đề lớn (World Premise):** Trong đa vũ trụ có những thế giới chỉ còn những phút cuối cùng trước khi biến mất vĩnh viễn. Nhân vật chính **Ren** đi đến từng thế giới sắp tắt — không thể cứu họ, chỉ chứng kiến, chụp lại một tấm ảnh phim và ghi vào cuốn sổ điều cuối cùng cư dân ở đó lựa chọn làm. Mỗi tập mở ra **1 thế giới mới & 1 cung bậc cảm xúc khác nhau** (bi tráng, bí ẩn rợn nhẹ, chữa lành, sâu lắng đời thường), mở đầu bằng hook đếm ngược thời gian và kết bằng câu chuyện ý nghĩa đọng lại.
-- **Đánh số tập:** `Thế Giới #001`, `Thế Giới #002`, `Thế Giới #003`...
-- **Ngôn ngữ chính:** **Tiếng Việt** (lời kể & phụ đề tiếng Việt chuẩn dấu).
-- **Nhân vật chính cố định — Ren:**
-  - Chàng trai trẻ đầu 20 tuổi, tóc đen hơi rối bay nhẹ, ánh mắt sâu lắng trầm tĩnh.
-  - Trang phục cố định: áo choàng dài xanh than tối màu cũ sờn nhẹ, áo len tối bên trong, quần tối màu, bốt da nâu.
-  - **Điểm nhận diện thương hiệu (Visual Anchors):** Chiếc **khăn choàng len màu cam-vàng ấm** bay nhẹ + **máy ảnh phim cổ màu bạc-đen** đeo dây da nâu trước ngực + **cuốn sổ da cũ** phát ánh sáng vàng ấm nhẹ.
-  - Xưng hô trong lời kể: **"Tôi"** (ngôi thứ nhất; tên thật **Ren**). **Công thức mở đầu CỐ ĐỊNH MỌI TẬP (Signature Dual-Hook):**
-    1. **Câu mở đầu cố định (`0:00–0:03`):** Mọi tập BẮT BUỘC mở đầu bằng đúng câu thương hiệu: **"Thế giới này chỉ còn đúng năm phút nữa là biến mất."** *(hoặc "Thế giới này chỉ còn năm phút nữa sẽ biến mất.")* — luôn là **thế giới** và luôn là **5 phút**, tuyệt đối không tự đổi thành "thành phố này / đoàn tàu này / 10 phút / 3 phút".
-    2. **Giới thiệu sự kỳ lạ của thế giới mới (`0:03–0:12`):** Ngay sau câu mở đầu là hiện tượng kỳ lạ / nghịch lý của thế giới tập đó (xoay vòng đủ mọi thể loại: chữa lành, bí ẩn rợn nhẹ, viễn tưởng, trinh thám, bi tráng, châm biếm sâu cay, kỳ ảo...).
-    3. **Câu giới thiệu Ren (`0:12–0:16`):** Ngay sau khi giới thiệu xong bối cảnh thế giới mới, mở mạch nhân vật bằng câu thương hiệu: **"Tôi là Ren, một nhà lữ hành đi qua những thế giới chỉ còn vài phút cuối đời."**
-- **Ảnh Reference đã khóa:**
-  - Nhân vật chính: `channel/refs/main-char-ref.png`
-  - Phong cách thế giới: `channel/refs/world-style-ref.png`
-- **Phong cách hình ảnh (Art Style Lock):**
-  - `32-bit hi-bit pixel art anime style inspired by Eastward, Sea of Stars, Katana ZERO, and Ghibli Pixel Art, crisp hard pixel edges, rich atmospheric lighting, cinematic 9:16 vertical framing, no blur, no 3D render, no UI or text`
-- **Thời lượng mục tiêu mặc định:** `90–120s` (`1 phút 30 – 2 phút`, khoảng `28–40 cảnh`, mỗi cảnh **chỉ `3s` hoặc `4s`, tối đa `4s`** — nhịp cắt nhanh, dứt khoát; YouTube Shorts hỗ trợ tới 3 phút).
-- **Phong cách kể chuyện & Voiceover (ĐÃ KHÓA):**
-  - **Model & Voice (Thuần Việt cố định 100%, không nhảy vùng miền):** `gemini-3.8-flash-tts` — Voice chính **`vi-vn-training-6`** (giọng Nam sáng, nhanh gọn, có lực nhấn; giọng dự phòng đã lưu: **`vi-vn-csagent-1`**).
-  - **Luật cứng Voiceover & Văn Phong Tự Nhiên (`viet-nhu-nguoi`):**
-    1. **100% góc nhìn của Ren (ngôi thứ nhất thuật lại):** KHÔNG trích lời thoại trực tiếp hay giả giọng nhân vật khác.
-    2. **1 Style duy nhất liền mạch từ đầu tới cuối (Single Turn):** KHÔNG tách nhiều Turn đổi Style qua lại (gây hẫng/nhảy giọng giữa chừng). Để toàn bộ kịch bản trong **1 Turn duy nhất** với đúng 1 Style cố định bên dưới.
-    3. **KHÔNG thêm từ khóa ép vùng miền hay phủ định thừa vào Style:** Dùng đúng Voice thuần Việt cố định **`vi-vn-training-6`** + Style ngắn gọn gốc; KHÔNG chèn `<breath>`, `<sigh>`, `<short pause>`, chữ IN HOA hay `!` gắt trong văn bản.
-    4. **Bắt buộc khử giọng AI theo skill `viet-nhu-nguoi` (`.agents/skills/viet-nhu-nguoi/`) + giữ đúng khí chất Nhà Lữ Hành (Ren):**
-       - **Khí chất Ren:** Trầm tĩnh, từng trải, giàu vốn sống và quan sát sắc sảo — dùng ngôn từ chuẩn mực, giàu hình ảnh, câu ngắn-dài tự nhiên như người đi nhiều nơi đang ghi chép lại ký ức.
-       - **CẤM 2 thái cực:** (a) **CẤM văn AI sách vở** (`không phải X, mà là Y`, `nơi một...`, `sống lưng chợt lạnh`, `thân ảnh`, `trong tích tắc`, triết lý dạy đời sáo rỗng); (b) **CẤM văn quá dân dã/suồng sã** (`tỉnh bơ`, `hết cứu`, `sạch trơn`, `hết vậy`). Bắt buộc chạy `python -I .agents/skills/viet-nhu-nguoi/scripts/scan.py` đạt sạch trước khi thu voice.
-  - **Style cố định duy nhất của kênh (KHÔNG sửa đổi):** `Engaging, expressive Vietnamese narrator, natural brisk pacing, clear vocal inflection.`
-- **Font & màu phụ đề chuẩn kênh:** Font sans-serif sạch hỗ trợ đầy đủ tiếng Việt, chữ trắng / trắng ấm, viền đen mỏng `Outline=2`, bóng nhẹ `Shadow=1`, không nền hộp (`BorderStyle=1`), đặt ở vùng an toàn dưới (`MarginV=240–300`).
+## 1. Bản Sắc Kênh & Nhân Vật Thương Hiệu
+- **Tên kênh chính thức (ĐÃ KHÓA):** **Bơ Ếch Xanh** (`@BoEchXanh`)
+- **Thị trường:** **Tiếng Việt** (`LANG = 'vi'`, khán giả YouTube Shorts / TikTok / Facebook Reels Việt Nam).
+- **Nhân vật thương hiệu — Người Quan Sát (Observer / Witness — xuất hiện mọi tập nhưng KHÔNG phải nhân vật chính gánh truyện!):** **Bơ** (`who: 'bo'` trong `roblock/studio/src/engine/chars/blocky.tsx`):
+  - Áo hoodie **xanh bơ tươi** có dây rút trắng đầu vàng, túi kangaroo, huy hiệu **lá sen tròn** trước ngực; **mũ len ếch xanh** có **2 mắt ếch 3D tròn xoe**.
+  - **Vai trò ĐÃ KHÓA từ Tập 2 trở đi:** Mỗi tập Bơ hóa thân vào một cuộc đời/vai phụ nhỏ ở vùng đất mới (*cậu bé bán vé bến phà, phụ việc lò gốm, học sinh bàn cuối, người giao thư, khách xem lễ hội...*), **đóng vai người kể & người quan sát**, chỉ tham gia tương tác nhẹ 1–2 đoạn nhỏ trong câu chuyện rồi chứng kiến toàn bộ cú lật của **nhân vật chính riêng của tập đó**.
+  - Xưng hô ngôi thứ nhất (ĐÃ KHÓA): **"tôi"**.
+- **Luật Đổi Mới 100% Nhân Vật & Bối Cảnh Qua Từng Tập (ĐÃ KHÓA — CẤM LẶP LẠI!):**
+  - **CẤM lặp lại bối cảnh cũ:** Tập 1 đã dùng khu phố ngoại ô & quảng trường → Từ Tập 2 trở đi, **mỗi tập bắt buộc dựng một thế giới/bối cảnh 3D mới hoàn toàn** (*hòn đảo nhiệt đới & cầu treo, bến tàu đêm sương mù, khu chợ làng gốm cổ, lớp học kỳ bí, rạp xiếc đèn màu, trạm hải đăng, thành phố trên mây, bảo tàng tượng sáp...*).
+  - **CẤM lặp lại dàn nhân vật phụ cũ:** Không tái sử dụng `Bin, Na, Tí, Ông Nội` hay bộ quần áo giống tập trước! Mỗi tập phải tạo **nhân vật chính mới + dàn phụ mới hoàn toàn** (tên mới, ngoại hình & trang phục tùy biến riêng cho bối cảnh tập đó).
+- **Câu mở đầu nhận diện thương hiệu (ĐÃ KHÓA — CẤM dùng "Ở thị trấn này..."):**
+  - Mọi tập bắt buộc mở bằng **`"Ở vùng đất này,..."`** để mô tả thế giới & luật lạ trước (chưa nhắc tên Bơ ở câu mở đầu).
+  - Sau khi thiết lập luật & thế giới, Bơ lướt qua giới thiệu vai quan sát nhỏ của mình (*"Ở đây tôi là Bơ, chỉ làm [vai nhỏ]..."*) rồi chuyển thẳng ống kính sang **Nhân Vật Chính của tập này** (*"Nhưng chuyện tôi sắp kể hôm nay là về [Tên nhân vật chính]..."*).
+- **Giọng đọc cố định của kênh (ĐÃ KHÓA — Mẫu A Sài Gòn Storyteller):**
+  - Model: `gemini-3.8-flash-tts` — Designed Voice ID: **`voice_8rt2k2cbjamh`** (*Bo Ech Xanh Saigon Storyteller A*, lưu tại `roblock/voice_audition_v2/optA_ro_saigon.json` — Nam Sài Gòn 26t ấm, hoạt ngôn, nhấn nhá cuốn hút sát style Rô Tới Chơi).
+  - Mastering chuẩn kênh: `speed ×1.15`, `pitch ×1.03`, EQ sáng rõ + nén lực broadcast (`-14 LUFS`, `acompressor`), style: `Ultra-lively, punchy, expressive Vietnamese animated Shorts storyteller, snappy dramatic emphasis on twists and numbers, upbeat comedic energy, zero dead pauses.`
+- **Phong cách phụ đề:** Font `Be Vietnam Pro 900`, cụm `2–4 từ`, viền đen dày, từ đang đọc **phóng to nảy lên màu vàng rực `#FFE033`** (hoặc đỏ `#FF5252` cho từ nhấn mạnh).
 
-## 2. Cấu Trúc Thư Mục Chuẩn
-- `channel/world-bible.md` — Lore chi tiết, quy tắc thế giới, hồ sơ nhân vật **Ren**, Voice Profile.
-- `channel/episodes-log.md` — Nhật ký các tập đã làm (bắt buộc đọc trước khi lên ý tưởng tập mới để không trùng và móc nối lore).
-- `channel/refs/` — Ảnh khóa nhân vật (`main-char-ref.png`) và phong cách thế giới (`world-style-ref.png`).
-- `channel/assets/` — Nhạc nền (BGM), SFX dùng chung, font chữ.
-- `episodes/ep-XX-<slug>/` — Thư mục từng tập gồm: `storyboard.md`, `voice-script.txt`, `vids-prompts.md`, `keyframes/`, `clips/`, `audio/`, `final.mp4`.
-
-## 3. Luật Cứng Sản Xuất (Áp Dụng Mọi Tập)
-1. **Không tự tạo video AI & không làm slideshow ảnh tĩnh:** Agent chỉ tạo kịch bản, storyboard, ảnh keyframe, và prompt I2V. Người dùng tự tạo clip chuyển động (`3s` hoặc `4s`, tối đa `4s`) từ keyframe trên Google Vids rồi bỏ vào `episodes/ep-XX/clips/` — hỗ trợ cả **1 file ghép liền tải 1 lần (`clips/raw.mp4`)** lẫn nhiều file lẻ (`01.mp4`, `02.mp4`...). Tuyệt đối không dùng FFmpeg `zoompan` trên ảnh tĩnh làm bản final.
-2. **Mỗi cảnh BẮT BUỘC chỉ `3s` hoặc `4s` (MAX `4s`, CẤM `5s`):** Trong `storyboard.md` và `vids-prompts.md`, luôn ghi rõ thời lượng chính xác bằng giây (`3s` hoặc `4s`) đi kèm từng keyframe để giữ nhịp chuyển cảnh nhanh, cuốn mắt, không bị đơ khung hình (Google Vids tối thiểu `3s`, tuyệt đối không chọn `5s`). Nếu câu voice dài hơn `4s`, tách thành 2 cảnh `3s + 3s` hoặc `3s + 4s`.
-3. **Quay phim thật, đổi góc máy liên tục:** Thay đổi framing mỗi `3–4s` (Extreme Close-Up, Over-the-Shoulder, Low-Angle, Tracking/Dolly, Slow Pan, Dutch Angle, Wide Reveal).
-4. **Khung hình sạch 100% & AN TOÀN CHÍNH SÁCH YOUTUBE (Advertiser-Friendly):**
-   - Không HUD góc màn hình, không hộp thoại RPG.
-   - **Tuân thủ tuyệt đối Chính sách Cộng đồng & Kiếm tiền YouTube + Safety Google Flow/Vids:** Mọi prompt tạo keyframe và prompt I2V tuyệt đối **KHÔNG** chứa máu me/vết thương hở (`blood`, `gore`, `bleeding`, `corpse`), bạo lực/vũ khí chĩa vào người hoặc trẻ em, tự hại/tự sát, kinh dị ghê rợn quá mức, nội dung gợi dục, hay logo/nhân vật có bản quyền. Luôn thể hiện bi kịch/tận thế bằng ngôn ngữ hình ảnh nghệ thuật an toàn (ánh sáng vỡ, bụi sao tan biến, sương mù, bóng đổ, đồng hồ dừng, giấy bay).
-5. **Phụ đề 1 dòng tối giản không khung + tô màu từ khóa đa sắc:** Tối đa 1 dòng (`3–6 từ`), không hộp nền đen, đặt ở vùng an toàn dưới (`MarginV=240–300`); tự động nhấn màu ngữ nghĩa (Đỏ san hô / Vàng hổ phách / Xanh cyan / Xanh ngọc — tối đa 1 cụm từ/dòng).
-6. **Âm thanh rõ giọng nói & CẤM THOẠI TIẾNG ANH TỪ GOOGLE VIDS:**
-   - BGM nền & SFX giữ hài hòa dưới giọng kể Ren (chuẩn YouTube `-14 LUFS`, tự động nén sidechain nhẹ khi Ren cất giọng).
-   - **Luật cứng Prompt I2V (Google Flow Veo 3.1 / Google Vids):** Tuyệt đối **KHÔNG** dùng động từ gợi mở lời nói (`speaking`, `talking`, `asking`, `whispering`, `chatting`, `saying`, `laughing out loud`) khiến AI tự đẻ ra thoại tiếng Anh đè lên giọng Ren, và **CẤM nhạc nền tự sinh** (để tránh Veo tự chèn nhạc lộn xộn đè lên BGM kênh). Mọi prompt I2V **BẮT BUỘC** dùng diễn xuất câm (`silent gaze`, `gentle closed-mouth smile`, `soft nod`, `quietly pointing`) và chốt đuôi bằng: **`no music, no background music, no soundtrack, no dialogue, no speech, no voices, no talking, closed mouths, subtle natural ambient foley only`**.
-
-## 4. Quy Trình 4 Skill Nhanh (Gõ `@s1` → `@s4`)
-- `@s1` (`s1-channel`): Lập/cập nhật chủ đề lớn, nhân vật chính, ảnh reference, Voice Profile và ghi bản sắc kênh.
-- `@s2` (`s2-script`): Gợi ý ý tưởng tập mới (hoặc nhận kịch bản người dùng đưa) → xuất `storyboard.md` + `voice-script.txt` kèm thời lượng từng cảnh (`3s` hoặc `4s`, tối đa `4s`) và prompt ảnh + prompt I2V chuẩn chính sách YouTube.
-- `@s3` (`s3-keyframes`): Đo nhịp voice (`audio/voice.wav`), tạo bộ ảnh khóa riêng của tập (`world-style-ref.png` + `char-sub-1-ref.png` cho nhân vật phụ để 100% đồng nhất trang phục/gương mặt) + xuất `batch-keyframe-prompts.txt` gắn thẻ định tuyến `[REF:...]` cho `PIXEL BATCH 9:16` và `vids-prompts.md` (mỗi frame kèm đúng `3s`/`4s` và prompt I2V câm thoại cho Google Vids).
-- `@s4` (`s4-assemble`): Ghép các clip trong `clips/` + audio trong `audio/` bằng FFmpeg (căn sub mili-giây bằng `gemini-3.5-transcribe`, xóa logo pixel-exact) → xuất `final.mp4` chuẩn `1080x1920`, tự động thiết kế bộ **Thumbnail High-CTR** (`thumb-poster.jpg` & `thumb-clean.jpg` không dính sub) và cập nhật `channel/episodes-log.md`.
+## 2. Luật Cứng Đạo Diễn & Diễn Xuất (Bắt Buộc Mọi Tập)
+1. **4 Luật Viral Kịch Bản (`R1_STORY.md` — Đa dạng mô-típ, CẤM rập khuôn!):**
+   - Luật gói trong **1 câu ≤ 12 chữ**, nói xong trong 3–5 giây đầu; cái giá biết rõ trước giây 10.
+   - **CẤM lặp mô-típ cũ ("bị xem thường / chê cười → lật kèo")!** Đa dạng thể loại: hài tình huống lách luật, chuỗi leo thang bất ngờ, giải đố thông minh, phiêu lưu kỳ thú, ấm áp vui nhộn. Không bắt buộc gò bó đúng 1 nhân vật chính — có thể là nhiều nhân vật cùng tương tác với luật lạ, miễn câu chuyện hay & bất ngờ!
+   - **Bơ chỉ là Người Quan Sát / Nhân Chứng** tham gia thoáng qua 1–2 tương tác nhỏ.
+   - **Đa dạng ánh sáng & không khí:** Hạn chế làm cảnh đêm tối liên tục! Ưu tiên nhiều tập **ban ngày rực rỡ, nắng vàng, hoàng hôn, không gian màu sắc tươi sáng** xen kẽ với tập bí ẩn.
+   - **Cú lật cho THẤY bằng 1 hình ảnh đắt giá**, không kể dài dòng; câu cuối gọi lại luật.
+   - Thời lượng mục tiêu: **`2:00 – 2:45`** (`120s – 165s`), **0 tên thương hiệu / nền tảng game / tên thật**.
+2. **Thế Giới 3D Rộng Nhiều Không Gian (4–5 Khu Vực Riêng Biệt / Tập), Tỉ Mỉ Chuẩn Hoạt Hình & Nhịp Cắt Siêu Nhanh:**
+   - **CẤM nhồi cả tập vào 1 sân nhỏ duy nhất!** Mỗi tập BẮT BUỘC xây một bản đồ rộng (`50m – 90m`) gồm **4–5 không gian/khu vực khác hẳn nhau về màu sắc, kiến trúc và đạo cụ** (*VD: Quảng trường cổng vào → Đại sảnh mái vòm → Hành lang quán xá rượt đuổi → Sân ga đoàn tàu ngoài trời → Đường ray đồi nắng*), để nhân vật di chuyển liên tục qua từng hồi — **TUYỆT ĐỐI không bị lặp bối cảnh hình ảnh!**
+   - **CẤM TUYỆT ĐỐI khối hộp 1 màu trơn lơ lửng trong khung hình (Luật Chi Tiết Mọi Vật Thể):** MỌI công trình, vách núi, mặt đường, cây cối, xe cộ và quầy hàng lọt vào ống kính BẮT BUỘC phải được dựng chi tiết nhiều lớp + có **procedural CanvasTexture** (*tòa nhà phải có mái ngói/mái vòm, cửa sổ lùi sâu có khung chia ô + cửa chớp + bậu hoa, mái hiên sọc, biển hiệu, cột phào chỉ, đèn đường; vách núi phải phân tầng địa chất đá xếp lớp, mỏm đá, cây xương rồng/thông, suối chảy; cây cối phải có tán lá nhiều tầng nhiều sắc độ xanh + gốc rễ; mặt đường có gạch lát/nhựa đường/vỉa hè có bó vỉa*).
+   - **Nhịp cắt cứng điện ảnh chuẩn Pro (`K1sY-YhSjqg` Benchmark — CẤM zoom xa / xoay trái-phải đơ cứng!):**
+     - **Nhịp cắt siêu sắc (`avg 1.5s–1.8s`, MAX `2.5s` / cú cắt!):** MỖI cú cắt bắt buộc là 1 `Take` riêng trong `TAKES[]` (`1` key/Take, `settle: [0, 0.01]` không nảy zoom), mục tiêu **`95–110` cú cắt cứng / tập `2:35–2:55`** — KHÔNG BAO GIỜ giữ 1 góc máy quá `2.5s`, KHÔNG gộp nhiều `K(...)` trượt ngang, và **CẤM TUYỆT ĐỐI `arc: ±20°`** xoay trái-phải máy móc (`arc: 0`).
+     - **Chuyển động máy sạch chuẩn điện ảnh (4 kiểu thay cho xoay trái-phải):** (1) **Tĩnh sắc nét / Push-in nhẹ** (`push: 1.00–1.08`), (2) **Dolly-in mạnh** (`push: 1.12–1.18` hoặc `fov1`), (3) **Tilt/Crane dọc lên-xuống** (`crane` hoặc `sy -> sy1`), (4) **Slide/Truck ngang theo đường thẳng** (`sx -> sx1`).
+     - **Tỷ lệ cỡ cảnh dọc 9:16 thoáng mắt chuẩn `K1sY-YhSjqg` (CẤM lạm dụng zoom cận quá mức!):**
+       - **`~55%` Trung toàn / Toàn thân hành động (`b:who` cỡ `MS`/`FS`, `fov 40–46`):** Thấy rõ **toàn thân nhân vật + hành động tay chân + bối cảnh/đạo cụ xung quanh** để khán giả dễ theo dõi diễn biến, đổi góc liên tục (chính diện, 3/4, OTS, góc thấp Dutch, góc cao, Bird's-Eye).
+       - **`~25%` Trung cận biểu cảm (`bmid:who` cỡ `MS`/`MCU`, `fov 38–42`):** Thấy từ thắt lưng lên đầu + động tác tay + nền cảnh — KHÔNG crop sát mặt bịt kín màn hình!
+       - **`~12%` Cận cảnh điểm nhấn (`CU` / `bfeet:who` cỡ `MCU`, `fov 34–38`):** **CHỈ dùng ở đúng `10–14` khoảnh khắc đắt giá nhất tập** (hóa đá, gãy ván, đồng hồ đếm ngược, cú lật bất ngờ, biểu cảm sốc cao trào) — tuyệt đối không vượt quá `15%` tổng số cú cắt!
+       - **`~8%` Góc rộng chuyển khu vực (`FS`/`WS`, `1.5s–2.0s`):** Mở không gian mới hoặc kết tập.
+     - **Đa dạng góc máy cực đoan 360° qua từng cú cắt:** Kết hợp *Cận mặt đối thoại (Shot/Reverse-Shot)*, *Góc qua vai (OTS)*, *Góc chính diện lao thẳng ống kính*, *Góc thấp ngước lên (`el = -14°..-4°`) kèm nghiêng Dutch Angle (`roll = ±6°..±12°`)*, *Góc cao đè xuống (`el = +30°..+48°`)*, và *Góc Bird's-Eye nhìn thẳng từ trên đỉnh xuống (`el = +72°..+82°`)*.
+3. **Diễn xuất tự do theo đúng nội dung (`Keyframe Acting v10`, CẤM lặp 1–2 pose cứng!):**
+   - Luôn dùng hệ thống **`act` (Keyframe Acting)** trong `blocky.tsx` để biên đạo **hành động riêng khớp từng câu thoại** (khuấy nồi canh, xoa đầu, cúi nhìn giày, vấp ngã đập mặt rồi lồm cồm đứng dậy, ngó nghiêng sau hàng rào, đập cửa, kéo tay bạn, ôm mặt, chỉ trỏ...) kết hợp **Live Face v8** (chớp mắt, liếc mắt, lip-sync theo cảm xúc, giọt lệ/mồ hôi) và **3D Pop Icons** (`!`, `?`).
+4. **Âm thanh dày đặc (Nhạc Thương Hiệu + Phối Động + 60+ SFX nổi rõ):**
+   - **Nhạc Thương Hiệu Mở Đầu (ĐÃ KHÓA mọi tập):** **`Sneaky Snitch`** (`roblock/assets/bgm_v2/bgm1_sneaky_quirky.mp3`, CC-BY Kevin MacLeod) cho Hồi 1–3 mở đầu *"Ở vùng đất này..."* để tạo nhận diện tức thì.
+   - **Nhạc Hồi giữa & cuối (Freestyle theo nội dung từng tập):** Chuyển mượt theo cao trào (ấm áp `bgm8_the_builder_bright.mp3`, kịch tính quái vật `bgm7_hitman_tension.mp3` / `bgm3_epic_chase_action.mp3`, bùng nổ chiến thắng `bgm5_call_to_adventure_epic.mp3`).
+   - Luôn lồng **60+ SFX sắc nét, âm lượng nổi rõ** vào `bed.wav` (*whoosh chuyển cảnh, pop hiện thẻ, boing, sét đánh, đóng băng, bước chân khổng lồ, bonk hài hước, còi báo động, nổ cổng, whip-snap, fanfare*) dưới giọng đọc `-14 LUFS`.
+5. **Render 0 đồng trên GPU RTX 3050 & Chống Che Tường 100% (`SOLIDS` Bắt Buộc):**
+   - **BẮT BUỘC đăng ký toàn bộ hộp va chạm (`[x0, x1, y0, y1, z0, z1, name]`)** của mọi tòa nhà, cửa tiệm, bục, máy quét và vòng nhà nền (`skyline` cách tâm `≥ 28m`) vào `solids.ts` khi dựng thế giới 3D mới — **CẤM để `SOLIDS = []`**!
+   - Luôn chạy `node render.mjs --gates` đạt **`GATES: PASS hard=0`** (kiểm tra ray-cast 100% khung hình không xuyên/che tường) trước khi render Full HD `1080x1920` trong `roblock/studio/` (`remotion.config.ts` đã bật `angle` GPU) và soi **100% các cú cắt (all-cuts audit)** bằng `read_file` trước khi bàn giao.

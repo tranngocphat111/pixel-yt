@@ -1,0 +1,36 @@
+[hook_wide] Ở vùng đất này, tròn mười tuổi, [hook_machine] ai cũng phải bốc một siêu năng lực từ cỗ máy khổng lồ.
+[price_card] Ai bốc trúng thẻ xám hạng F… [price_gate] sẽ bị đẩy thẳng ra rìa vùng đất, một mình canh Cổng Quái Vật suốt cả mùa hè.
+
+[friends_1] Đám bạn tôi đứa nào cũng bốc toàn thẻ xịn phát sáng rực rỡ.
+[bin_card] Thằng Bin bốc trúng thẻ đỏ hạng S: siêu tốc độ tia chớp! [bin_dash] Nó phóng một vèo ngang con phố, [bin_bakery] giành sạch bánh nóng ở tiệm bánh chỉ trong hai giây.
+[na_card] Con Na bốc được thẻ xanh hạng A: đóng băng! [na_ice] Chạm tay tới đâu là có ngay cả núi kem mát lạnh ăn miễn phí.
+[ti_card] Còn thằng Tí thì bốc trúng năng lực khổng lồ, [ti_lift] gồng người to gấp đôi rồi nhấc bổng nguyên chiếc xe kem lên cười khoái chí.
+[orb_1] Ở đây có đúng một luật sắt: bằng mọi giá phải bảo vệ Viên Ngọc Ánh Sáng đặt giữa quảng trường — [orb_2] vì mất nó, cả vùng đất sẽ chìm vào bóng đêm vĩnh viễn.
+
+[bo_1] Còn tôi? Tôi là Bơ — đứa đội chiếc mũ ếch xanh, [bo_card] và cũng là người duy nhất trong năm năm qua bốc trúng tấm thẻ xám hạng F.
+[bo_jump] Năng lực của tôi cùi đến mức cả quảng trường cười lăn lộn: tôi chỉ bật nhảy cao hơn người thường một chút, [bo_tongue] và bắn ra được một sợi dây dính màu hồng dài đúng ba mét… y hệt lưỡi ếch!
+[tease_1] Thằng Bin giơ tấm thẻ S lấp lánh chỉ thẳng vào mặt tôi trêu chọc: [tease_2] Ê Bơ Bắt Ruồi! Ra cổng mà canh muỗi đi nhé!
+[walk_1] Cả đám cười ồ lên, còn tôi chỉ biết cúi gầm mặt, [walk_2] lủi thủi đi ra chiếc chòi canh vắng tanh tận cuối phố.
+
+[gramp_1] Tối hôm đó, Ông Nội mang cơm nóng ra chòi cho tôi, [gramp_2] đặt tay xoa nhẹ chiếc mũ ếch rồi bảo:
+[gramp_3] Bơ à, năng lực càng rực rỡ thì càng dễ bị lộ. [gramp_4] Còn thứ nhỏ bé, lặng lẽ… lại hay tóm được thứ mà mắt thường không bao giờ thấy.
+[doubt_1] Lúc đó tôi chỉ gật đầu cho ông vui, [doubt_2] chứ trong bụng nghĩ thầm: sợi dây dính ba mét thì làm ăn gì được với quái vật chứ?
+
+[moon_1] Rồi một đêm trăng đỏ rực, [moon_siren] còi báo động hú vang khắp vùng đất!
+[gate_boom] RẦM! Cánh Cổng Quái Vật ngoài rìa phố nổ tung thành từng mảnh!
+[mon_1] Một con Quái Vật Thủy Tinh Tàng Hình trượt vọt vào trong — [mon_2] thân nó trong suốt như không khí, chỉ lộ đúng hai con mắt tím rực và mấy dấu chân lấp lánh trên mặt đường!
+[steal_1] Nó lao thẳng vào giữa quảng trường, giật phăng Viên Ngọc Ánh Sáng! [steal_dark] Cả vùng đất lập tức tắt phụt, tối đen như mực!
+[bin_fail_1] Thằng Bin bật tia chớp lao vào vung đấm — [bin_fail_2] nhưng quái vật trong suốt né phắt đi, Bin đâm thẳng vào cột đèn ngã chỏng vó!
+[na_fail_1] Con Na vội bắn băng phủ trắng cả mặt đường — [na_fail_2] nhưng nó đã nhảy vọt lên mái tiệm bánh, băng chỉ đóng trúng toàn không khí!
+[ti_fail_1] Thằng Tí gồng khổng lồ đập rầm xuống phố cũng đánh hụt sạch! [mon_roof] Con quái vật cười khùng khục, leo tót lên tận nóc tiệm bánh cao nhất, giơ cao Viên Ngọc sắp nuốt chửng!
+[panic_all] Cả đám đứng dưới đường hét toáng lên, bất lực hoàn toàn.
+
+[recall_1] Đứng ngay bên dưới, câu nói của Ông Nội bỗng vang lên trong đầu tôi.
+[aim_1] Tôi không thèm nhìn vào khoảng không tìm quái vật — tôi chỉ khóa mắt đúng vào quầng sáng vàng của Viên Ngọc đang lơ lửng trên cao… [jump_hero] rồi nhún chân, bật nhảy một cú cao vút lên tận mái nhà!
+[snap_1] CHÓP!
+[snap_2] Sợi dây dính màu hồng dài ba mét từ tay tôi bắn vọt trong đêm, [snap_3] dính phập trúng ngay Viên Ngọc Ánh Sáng rồi giật phăng về!
+[flour_1] Quái vật mất đà loạng choạng — [flour_2] và cú giật mạnh của tôi kéo đổ luôn cả xô bột mì trắng trên bậu cửa sổ úp thẳng xuống đầu nó!
+[reveal_1] Lớp bột trắng phủ kín làm con quái vật tàng hình hiện nguyên hình — [reveal_2] hóa ra chỉ là một tên nhóc quái tí hon xấu xí, lăn lông lốc rơi bịch xuống mặt đường!
+[light_back] Ánh sáng vàng rực lập tức bừng lên khắp vùng đất! [cheer_1] Thằng Bin, con Na, thằng Tí chạy tới vây quanh há hốc mồm, Bin gãi đầu ngượng nghịu giơ ngón cái lên khen tôi.
+[card_evolve_1] Ngay trước mắt cả xóm, tấm thẻ xám hạng F trên tay tôi bỗng rung bần bật, [card_evolve_2] lóe sáng biến thành Thẻ Vàng Hạng S sáng rực nhất quảng trường!
+[end_1] Từ tối đó, ở vùng đất này chẳng còn ai dám gọi tôi là Bơ Bắt Ruồi nữa — [end_2] vì tấm thẻ hạng F ngày nào giờ đã sáng hơn cả thẻ S của bọn họ!

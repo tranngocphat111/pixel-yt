@@ -1,0 +1,20 @@
+[hook_rule] Ở vùng đất này, bạn tặng ai thứ gì, đúng sáu mươi giây sau bạn sẽ nhận lại gấp đôi!
+[demo_gift] Trên mỗi món đồ vừa trao tay đều hiện một đồng hồ đếm ngược sáu mươi giây: hễ tặng thật lòng, hết giờ hai món y hệt tự động hiện ra đầy tay bạn — giống bà cụ ở bến cảng vừa tặng một quả táo đỏ, đúng một phút sau giỏ bà đầy ắp hai quả táo căng mọng!
+[price_steal] Nhưng luật này có một cái giá cực gắt: ai tham lam đi cướp giật, đồng hồ lập tức chuyển đỏ rực — hết sáu mươi giây, chính thứ bạn cướp sẽ nhân đôi sức nặng đè ngược lại bạn, còn tài sản trong tay thì bay sạch gấp đôi!
+[bo_intro] Ở đây tôi là Bơ, chỉ làm cậu bé gõ chuông báo giờ ngay dưới chân Tháp Đồng Hồ Cát giữa chợ nổi, ngày nào cũng chứng kiến đủ trò dở khóc dở cười.
+[mit_bakery] Nhưng chuyện khiến cả khu chợ cười đau bụng nhất lại là về Mít — cô bé chủ xe bánh rán mật ong thơm lừng. Sáng nào Mít cũng vui vẻ tặng miễn phí bánh nóng cho mấy em nhỏ qua cầu, nên cứ sau sáu mươi giây bánh lại nhân đôi thơm phức chất đầy cả xe!
+[boss_arrive] Thấy quầy bánh của Mít đông nghịt khách, gã trùm chợ tham lam tên Bá Hộ Râu cùng hai tên tay sai Gấu và Cò tức tối kéo tới giở trò bẩn!
+[rock_trick] Lão biết luật cấm cướp ngang, nên vừa bước tới lão cố tình đập phịch một cục đá xanh nặng năm mươi ký lên bàn rồi cười đểu: "Ta tặng cô cục đá này!" — tính sau sáu mươi giây nhận lại hai tảng đá khổng lồ chặn kín lối vào tiệm bánh!
+[chest_steal] Chưa hết, nhân lúc Mít đang ngỡ ngàng, tên Gấu giả vờ xô đổ xe bánh, còn Bá Hộ Râu nhanh tay giật phăng chiếc rương tiền vàng cả tháng dành dụm của Mít rồi nhảy tót lên xe kéo phóng vút qua Sân Cân Đòn!
+[alarm_chase] Đèn đỏ trên chiếc rương tiền lập tức chớp điên cuồng đếm ngược: năm mươi chín, năm mươi tám! Đứng trên tháp chuông nhìn xuống mà tôi toát mồ hôi: vì Bá Hộ Râu đang phóng thẳng về Kho Tiền Đồng Cổ, định sang tay chiếc rương trước khi hết giờ để trốn phạt!
+[mit_calm] Ai cũng tưởng Mít mất trắng rồi, vậy mà cô bé lại cực kỳ bình tĩnh!
+[balloon_shortcut] Thay vì chạy bộ đuổi theo xe, Mít vớ ngay chùm hai mươi quả bóng bay khí heli vàng óng ở sạp bên cạnh, nhảy tắt qua mái sạp hàng chặn đầu xe lão ngay trước cổng Kho Tiền Đồng!
+[mit_bait] Mít cố tình giơ cao chùm bóng bay lấp lánh, mỉm cười thách ngược: "Bá Hộ giỏi thì cướp luôn túi vàng giấu trong chùm bóng này đi!"
+[boss_grab] Nghe hai chữ túi vàng, Bá Hộ Râu sáng rực hai mắt! Tham lam che mờ lý trí, lão thò tay giật phăng sợi dây bóng bay buộc chặt ngay vào thắt lưng mình, cười ha hả định chạy vào kho: "Hừ, thêm cả chùm này nữa là ta giàu to!"
+[countdown_zero] Mít không thèm đuổi nữa — cô bé khoanh tay đứng lại, chỉ thẳng lên Tháp Đồng Hồ Cát Quảng Trường đang rớt những hạt cát cuối cùng: năm, bốn, ba, hai, một… KENG!
+[punish_start] Đúng giây số không, luật vùng đất lập tức trừng phạt gấp đôi cả hai thứ lão vừa cướp!
+[chest_return] Chiếc rương tiền vàng trên xe lão nổ cái BỤP, tách thành hai rương tiền sáng lấp lánh tự bay vèo ngược về quầy bánh của Mít chất cao như núi!
+[balloon_double] Còn chùm hai mươi quả bóng bay heli lão vừa cột chặt vào thắt lưng bỗng PHÌNH TO GẤP ĐÔI thành bốn mươi quả bóng khổng lồ!
+[boss_fly] VÙ! Lực kéo khổng lồ nhấc bổng luôn cả Bá Hộ Râu lẫn hai tên tay sai đang bám chặt chân nhau, bay vút tít lên ngang đỉnh Tháp Đồng Hồ Cát quay vòng vòng kêu oai oái giữa tràng cười vỡ òa của cả khu chợ nổi!
+[mit_share] Còn Mít đứng dưới quảng trường cười tít mắt, hào phóng phát bánh rán nóng hổi cho tất cả mọi người!
+[outro_rule] Ở vùng đất này, cho đi thật lòng thì sáu mươi giây sau nhận lại gấp đôi — còn tham lam cướp giật, đôi khi thứ bạn giật được lại chính là tấm vé đưa bạn bay thẳng lên trời!

@@ -1,0 +1,27 @@
+[hook_plaza] Ở vùng đất này, tiền giấy chẳng mua được gì [hook_scanner] muốn mua bất cứ thứ gì, bạn phải trả bằng một nụ cười thật lòng trước máy quét!
+[price_fake] Cười giả tạo thì máy lập tức hú còi báo lỗi đỏ rực. [price_rule] Nụ cười càng to, món đồ mua được càng đắt [price_freeze] nhưng thanh toán xong, bạn sẽ mất sạch khả năng cười trong đúng hai mươi bốn tiếng.
+[bo_intro_1] Ở đây tôi là Bơ, chỉ làm cậu nhóc lau cửa kính tiệm bánh ngoài phố cầu vồng [bo_intro_2] ngày nào tôi cũng đứng xem đủ kiểu người cố nặn cười trước máy quét mà buồn cười muốn xỉu.
+
+[kid_ice] Mấy em nhỏ muốn ăn cây kem năm phần trăm thì dễ ợt, chỉ cần cười tủm tỉm một cái là máy kêu ting nhả kem ngay.
+[khoa_car] Nhưng sáng nay, Anh Khoa quyết tâm chốt đơn chiếc siêu xe mui trần màu đỏ đắt nhất phố, giá tận tám mươi phần trăm nụ cười!
+[khoa_try] Ảnh tự đứng cười mãi máy chỉ nhích tới ba mươi phần trăm. [khoa_clown] Thế là ảnh chơi lớn, thuê hẳn hai chú hề tới nhảy múa cù lét suốt nửa tiếng đồng hồ!
+[khoa_win] Ảnh cười ngả nghiêng muốn rụng rốn, thanh điểm vọt lên tám mươi phần trăm thanh toán thành công!
+[khoa_freeze] Nhưng vừa cầm chìa khóa ngồi lên siêu xe oai phong, mặt ảnh lập tức đơ cứng như tượng gỗ suốt cả ngày, ai vẫy tay chào cũng chẳng nhếch nổi mép!
+
+[hoang_1] Thế nhưng chuyện điên rồ nhất chiều hôm đó lại là về Ông Hoàng [hoang_2] vị tỷ phú giàu nhất phố, nổi tiếng với biệt danh Mặt Băng Giá vì suốt bốn mươi năm chưa từng cười lấy một lần!
+[crown_1] Giữa quảng trường cầu vồng vừa bày bán đúng một bảo vật: Chiếc Vương Miện Kẹo Ngọt, [crown_2] với mức giá không tưởng: một trăm phần trăm nụ cười tuyệt đối!
+[hoang_want] Ông Hoàng mê mẩn, tuyên bố phải mua bằng được.
+[try1_pull] Lần đầu tiên, ông đứng sát máy quét, lấy hai tay tự kéo khóe miệng lên cười nhe răng. [try1_fail] TÍT TÍT! Màn hình nháy đỏ lòm: không phần trăm cười giả tạo!
+[try2_clown] Ông bực mình vung tiền thuê luôn hai chú hề nhảy lộn nhào tung hứng tấu hài trước mặt. [try2_bo] Tôi đứng lau kính bên cạnh cười muốn sặc, còn Ông Hoàng khoanh tay mặt lạnh tanh: không phần trăm thất bại!
+[try3_mai] Chưa chịu thua, ông thuê cả Chị Mai chủ tiệm bánh nhảy điệu gà con, thổi kèn tiệc tùng ầm ĩ cả con phố… [try3_fail] nhưng máy quét vẫn kêu è è báo lỗi không phần trăm!
+
+[giveup_1] Ông Hoàng thở dài chán nản quay lưng bỏ về, tôi cầm chiếc giẻ lau đứng lắc đầu tiếc giùm.
+[banana_1] Ai ngờ vừa bước đúng ba bước, đôi giày bóng loáng của ông giẫm phắt trúng một cái vỏ chuối vàng nằm ngay lề đường!
+[slip_1] VÈO! Ông trượt dài như vận động viên trượt băng, [slip_2] vung tay chới với húc thẳng vào xe đẩy bánh của Chị Mai!
+[cake_1] BẸP! Nguyên chiếc bánh kem dâu ba tầng úp trọn lên đầu ông, chiếc mũ cao quý tộc bay vèo, [duck_1] còn con vịt cao su vàng rơi phịch đậu ngay trên chóp mũi kêu lên một tiếng: CHÍP!
+[silence_1] Cả quảng trường nín thở im phăng phắc, ai cũng tưởng ông sắp nổi trận lôi đình.
+[mirror_1] Nhưng Ông Hoàng chậm rãi quay sang nhìn chính mình trong tấm kính tiệm bánh tôi vừa lau sáng bóng [mirror_2] một ông tỷ phú mặt dính đầy kem dâu, mũi đội con vịt vàng!
+[laugh_1] Đôi vai ông bỗng rung lên… [laugh_2] rồi ông ôm bụng phá lên cười sằng sặc, một tràng cười thật lòng và sảng khoái nhất cuộc đời!
+[scan_100] TING TING TING! Máy quét sau lưng ông bỗng bùng sáng cầu vồng, thanh điểm vọt kịch kim một trăm phần trăm thanh toán thành công! [confetti_1] Pháo giấy nổ rợp trời, lồng kính bật mở trao Chiếc Vương Miện Kẹo Ngọt lên tận tay ông!
+[end_freeze] Đúng một giây sau, mặt Ông Hoàng lập tức đơ cứng lại suốt hai mươi bốn tiếng đúng luật [end_happy] nhưng với chiếc vương miện đặt trên đầu đầy kem, đó lại là bức tượng mặt lạnh hạnh phúc nhất phố!
+[outro_1] Ở vùng đất này, tiền có thể thuê cả đoàn hề… [outro_2] nhưng nụ cười đắt giá nhất đôi khi lại đến từ đúng một cái vỏ chuối!
